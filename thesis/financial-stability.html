@@ -88,12 +88,15 @@ table tr[data-measure]{cursor:pointer;transition:background .25s}table tr[data-m
 <div class="kpi"><b>20,716 → 28,321</b><span>Total revenue, bln UZS (<span class="up">+36.7%</span>)</span></div>
 <div class="kpi"><b>0.70 → <span class="down">0.42</span></b><span>Current liquidity ratio (norm 1–2)</span></div>
 <div class="kpi"><b>0.51 → 0.49</b><span>Autonomy ratio (equity share)</span></div>
-<div class="kpi"><b>0.98 → <span class="down">0.99</span></b><span>Altman Z-score (critical level 1.23)</span></div>
+<div class="kpi"><b>0.85 → <span class="down">0.73</span></b><span>Altman Z-score (critical level 1.23)</span></div>
 <div class="kpi"><b>−43,934 → <span class="down">−59,183</span></b><span>Own working capital, bln UZS</span></div>
 </div></section>
 
 <section class="glass"><h2>Why it matters · Goal &amp; tasks</h2>
 <p class="note">Financial stability determines solvency, competitiveness and investment attractiveness. The study follows Presidential Decree No. PP-4664 of 04.04.2020 on priority measures to raise the financial stability of the oil and gas industry. <strong>Goal:</strong> practical recommendations to strengthen the financial stability of Uzbekneftegaz JSC. <strong>Tasks:</strong> (1) theory and indicator system; (2) comprehensive analysis of financial condition, 2021–2024; (3) key influencing factors; (4) practical recommendations based on the findings.</p></section>
+
+<section class="glass"><h2>Methodology</h2>
+<p class="note">The thesis combines three complementary approaches. <strong>Absolute indicators</strong> compare own working capital and long-/short-term funding sources with inventories, giving the three-component stability type S (Uzbekneftegaz is mainly S(0;0;1) — unstable). <strong>Relative indicators</strong> cover autonomy (norm &gt;0.50), financial leverage (&lt;0.70), manoeuvrability, liquidity ratios and the A1–A4 / P1–P4 balance-liquidity grouping. <strong>Integral assessment</strong> uses Altman’s five-factor model: K₁ net working capital/assets, K₂ net profit/assets, K₃ profit before tax/assets, K₄ equity/liabilities and K₅ revenue/assets; Z &lt; 1.23 is the crisis zone, 1.23–2.90 the grey zone and Z ≥ 2.90 the stable zone. Calculations use Uzbekneftegaz consolidated financial statements for 2021–2024.</p></section>
 
 <section class="glass"><h2>Revenue by segment, bln UZS</h2>
 <div class="btns" id="revBtns"></div><div id="revChart"></div><div class="legend" id="revLegend"></div>
@@ -104,7 +107,7 @@ table tr[data-measure]{cursor:pointer;transition:background .25s}table tr[data-m
 <div class="btns" id="liqBtns"></div><div id="liqChart"></div>
 <p class="note">All three ratios stay below normative levels throughout 2021–2024 and deteriorate by 2024 — the balance sheet does not meet absolute-liquidity conditions in any year.</p></section>
 <section class="glass"><h2>Altman Z-score (five-factor model)</h2><div id="zChart"></div>
-<p class="note">Z stays in the range 0.90–0.99, below the 1.23 critical level — the “crisis (unstable)” zone with a high probability of financial distress.</p></section>
+<p class="note">Z stays in the range 0.60–0.85, below the 1.23 critical level — the “crisis (unstable)” zone with a high probability of financial distress.</p></section>
 </div>
 
 <section class="glass"><h2>Balance-sheet structure, % of total</h2>
@@ -114,19 +117,20 @@ table tr[data-measure]{cursor:pointer;transition:background .25s}table tr[data-m
 <section class="glass"><h2>Proposed measures &amp; modelled effect</h2>
 <table><tr><th>Measure</th><th>Volume</th><th>Expected effect</th></tr>
 <tr data-measure="0"><td><strong>1. Receivables factoring</strong> (via NBU, 90% advance, 6.3% commission)</td><td>1,604 bln UZS</td><td>Net inflow 1,502.9 bln UZS; lower current liabilities, fewer cash gaps</td></tr>
-<tr data-measure="1"><td><strong>2. Loan prolongation</strong> (1–2 yr loans moved to 3–5 yrs, 9% p.a.)</td><td>7,794 bln UZS</td><td>Short-term share 33% → 26%; interest saving ≈466 bln UZS</td></tr>
+<tr data-measure="1"><td><strong>2. Loan prolongation</strong> (1–2 yr loans moved to 3–5 yrs, 5.98% p.a.)</td><td>7,794 bln UZS</td><td>Keeps 7,794 bln UZS in turnover; annual interest ≈466 bln UZS</td></tr>
 <tr data-measure="2"><td><strong>3. Recapitalisation</strong> (additional state contribution)</td><td>2,000 bln UZS</td><td>Equity 66,677 → 68,677; autonomy ≈0.50; leverage 1.05 → ≈1.02</td></tr></table>
 <div style="height:16px"></div><div id="effChart"></div><div class="legend"><span><i style="background:#b9c9dc"></i>Before</span><span><i style="background:#1b2a4a"></i>After measures</span></div>
-<p class="note">Combined effect: absolute liquidity 0.09 → 0.33, quick liquidity 0.26 → 0.48, current liquidity 0.42 → 0.73, autonomy 0.49 → 0.50, financial leverage 1.05 → 1.02.</p></section>
+<p class="note">Combined effect: absolute liquidity 0.09 → 0.23, quick liquidity 0.26 → 0.39, current liquidity 0.42 → 0.66, autonomy 0.49 → 0.50, financial leverage 1.05 → 1.02.</p></section>
 
 <section class="glass"><h2>Main findings</h2><ol class="find">
-<li>Insufficient liquidity in 2021–2022, worsening by 2024: current ratio 0.42 vs 0.70 in 2021, quick ratio 0.26 vs 0.42, absolute ratio 0.09 vs 0.15.</li>
-<li>Own funds grew 57,191 → 66,677 bln UZS (+16.6%), yet the own-working-capital deficit deepened from −43,934 to −59,183 bln UZS.</li>
-<li>Non-current assets grew 101,125 → 125,860 bln UZS (+24.5%) — a highly capital-intensive business.</li>
-<li>Current liabilities grew +57.2% and long-term liabilities +14.7%, confirming rising dependence on borrowed capital.</li>
-<li>The Altman Z-score (0.98 in 2021, 0.99 in 2024, dipping in 2023) stays below the 1.23 critical level.</li>
-<li>A persistent deficit across liquidity groups, largest in long-term liquidity.</li>
-<li>Overall: an imbalanced asset/liability structure, low liquidity and high dependence on borrowed financing — autonomy 0.51 → 0.49, leverage 0.96 → 1.05.</li>
+<li>Four industry factors drive the results: regulated gas tariffs alongside market-priced refined products; a currency mismatch (mostly foreign-currency debt vs mainly som revenue, 93.1% domestic in 2024); high capital intensity; and 99.9% state ownership, which both supports and constrains the company.</li>
+<li>Revenue grew 20,716 → 28,321 bln UZS (+36.7%), led by refined oil &amp; gas products (share 46.4% → 53.5%); gas transportation collapsed 329 → 85 bln UZS.</li>
+<li>Non-current assets grew 101,125 → 125,860 bln UZS, mainly investments in joint ventures and associates (21,148 → 46,657), while cash fell 2,217 → 1,283 bln UZS.</li>
+<li>Debt shifted to the short term: loans due within one year rose from 16.2% to 32.8% of loans, loans over five years fell from 46.8% to 3.5%; current liabilities grew +57.2%.</li>
+<li>Own working capital stayed deeply negative (−43,934 → −59,183 bln UZS) because non-current assets grew faster than equity; stability type was mainly S(0;0;1), unstable, with a temporary S(0;1;1) in 2023.</li>
+<li>Liquidity weakened by 2024 (current 0.42, quick 0.26, absolute 0.09); no absolute-liquidity condition held in any year. Receivables quality also limits cash: 725 bln UZS was overdue over 90 days in 2024.</li>
+<li>Altman Z was 0.85, 0.73, 0.60 and 0.73 — always in the crisis zone below 1.23, dragged down by negative net working capital (K₁) and weak asset profitability (K₂, K₃).</li>
+<li>Factoring, loan prolongation and recapitalisation improve liquidity (current ratio 0.42 → 0.66) and autonomy (0.488 → 0.503), but S(0;0;1) remains: the measures reduce tension rather than fully restore stability.</li>
 </ol></section>
 
 </div><div id="tip"></div><div id="modalBack"><div id="modal" role="dialog" aria-modal="true"><button class="mclose" id="mClose" aria-label="Close">✕</button><div id="mBody"></div></div></div>
@@ -155,7 +159,7 @@ function drawLiq(){const c=document.getElementById('liqChart');c.innerHTML='';co
  el('line',{x1:50,y1:280,x2:500,y2:280,stroke:'#b9c9dc'},s);c.appendChild(s)}
 const lb=document.getElementById('liqBtns');liq.forEach(([n],i)=>{const b=document.createElement('button');b.textContent=n;if(!i)b.className='on';b.onclick=()=>{liqIdx=i;[...lb.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');drawLiq()};lb.appendChild(b)});drawLiq();
 /* Z score */
-(function(){const c=document.getElementById('zChart');const s=svg(520,320),vals=[0.98,0.97,0.90,0.99],max=2;
+(function(){const c=document.getElementById('zChart');const s=svg(520,320),vals=[0.85,0.73,0.60,0.73],max=2;
  const Y=v=>280-v/max*240;el('rect',{x:50,y:Y(1.23),width:450,height:280-Y(1.23),fill:'rgba(192,57,43,.08)'},s);
  el('line',{x1:50,y1:Y(1.23),x2:500,y2:Y(1.23),stroke:'#c0392b','stroke-dasharray':'6 5','stroke-width':2},s);txt(s,500,Y(1.23)-8,'critical 1.23','end',12.5,'#c0392b',700);
  let pts=vals.map((v,i)=>`${105+i*120},${Y(v)}`).join(' ');el('polyline',{points:pts,fill:'none',stroke:'#c0392b','stroke-width':3,'stroke-linejoin':'round'},s);
@@ -170,7 +174,7 @@ function drawBal(){const c=document.getElementById('balChart');c.innerHTML='';co
  document.getElementById('balLegend').innerHTML=bal[balMode].map(([n,col])=>`<span><i style="background:${col}"></i>${n}</span>`).join('')}
 const bb=document.getElementById('balBtns');Object.keys(bal).forEach(m=>{const b=document.createElement('button');b.textContent=m;if(m===balMode)b.className='on';b.onclick=()=>{balMode=m;[...bb.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');drawBal()};bb.appendChild(b)});drawBal();
 /* Effect before/after */
-(function(){const c=document.getElementById('effChart');const data=[['Absolute liquidity',0.09,0.33],['Quick liquidity',0.26,0.48],['Current liquidity',0.42,0.73],['Autonomy',0.49,0.50],['Leverage',1.05,1.02]];
+(function(){const c=document.getElementById('effChart');const data=[['Absolute liquidity',0.09,0.23],['Quick liquidity',0.26,0.39],['Current liquidity',0.42,0.66],['Autonomy',0.49,0.50],['Leverage',1.05,1.02]];
  const s=svg(760,340),max=1.2;data.forEach(([n,a,b],i)=>{const x=60+i*140;
  [[a,'#b9c9dc','Before'],[b,'#1b2a4a','After']].forEach(([v,col,lab],j)=>{const h=v/max*250;const r=el('rect',{x:x+j*46,y:290-h,width:40,height:h,fill:col,class:'bar',rx:4},s);bindTip(r,`${n} ${lab.toLowerCase()}: ${v.toFixed(2)}`);txt(s,x+j*46+20,282-h,v.toFixed(2),'middle',12.5,'#16283f',750)});
  txt(s,x+43,314,n,'middle',12.5)});el('line',{x1:40,y1:290,x2:730,y2:290,stroke:'#b9c9dc'},s);c.appendChild(s)})();
@@ -179,38 +183,38 @@ const bb=document.getElementById('balBtns');Object.keys(bal).forEach(m=>{const b
 let selYear=3; const revHidden=new Set(), balHidden=new Set();
 const fmt=(v,d=0)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const signed=(v,d=0)=>(v>0?'+':'')+fmt(v,d);
-const zVals=[0.98,0.97,0.90,0.99];
+const zVals=[0.85,0.73,0.60,0.73];
 const kpiDefs=[
  {id:'rev',label:'Total revenue, bln UZS',vals:totals,d:0,why:[
-  'Base year: refined oil & gas products (9,618) and gas sales (8,130) together supplied about 86% of revenue, so the company depended heavily on two segments.',
-  'Refined products jumped by 4,291 bln UZS and more than offset a 1,064 bln fall in gas sales — one strong segment carried the whole growth.',
-  'Both core segments grew together: gas sales +1,836 and refined products +1,409 bln UZS, the broadest-based growth of the period.',
-  'Gas sales (+685) and tolling raw-material processing (+224) offset a small fall in refined products (−167): growth continued, but slowed to +3.2%.']},
+  'Base year: refined oil & gas products (9,618; 46.4%) and gas sales (8,130) dominated. Gas/LNG prices are regulated by the Interdepartmental Tariff Commission, while refined products, polymers and sulphur are sold at market/exchange prices — so mix matters for growth.',
+  'Refined products jumped +4,291 bln UZS (+44.6%) and outweighed the −1,064 fall in gas sales; gas transportation also halved. Growth therefore came from the market-priced segment, not regulated gas.',
+  'Both core segments recovered together: gas +1,836 and refined products +1,409 bln UZS, with tolling raw-material processing +245. The thesis links the ceiling on faster growth to tariff regulation and domestic-market concentration.',
+  'Growth slowed to +3.2%: gas +685 and tolling processing +224 offset refined products −167. In 2024, 93.1% of revenue was domestic and 20% of gas sales were with related parties (29% in 2021), limiting pricing flexibility.']},
  {id:'cur',label:'Current liquidity ratio (norm 1–2)',vals:liq[0][1],d:2,why:[
-  'Current assets were only 9.9% of the balance against current liabilities of 14.3% — short-term debts already exceeded the assets meant to cover them.',
-  'Current liabilities rose to 15.2% of the balance while current assets reached only 10.6%, so coverage weakened further.',
-  'The only year at the norm: current assets jumped to 20.8% (plus 3.6% held for sale) against 20.0% current liabilities — a temporary balance-sheet reshuffle, not a trend.',
-  'Current assets collapsed back to 7.8% of the balance while current liabilities stayed high at 18.4%. That mismatch is why the ratio crashed to 0.42.']},
+  'Current assets were 11,154 bln UZS (9.9% of balance) against current liabilities of 16,004 (14.3%): capital intensity left too little liquid cover, so the balance was not absolutely liquid.',
+  'Current liabilities rose to 18,020 bln UZS while current assets slightly fell to 11,009; short-term loans were already replacing longer maturities.',
+  'The only year at the norm was temporary: current assets spiked to 28,174 bln UZS, helped by loans to related parties (7,558), an indemnification asset (9,143) and assets held for sale (4,887), even as current liabilities reached 27,129.',
+  'Those 2023 items reversed: current assets fell to 10,686 bln UZS (7.8%) and cash to 1,283, while current liabilities stayed at 25,158 (18.4%) and short-term loans reached 13,485 — hence 0.42.']},
  {id:'aut',label:'Autonomy ratio (equity share)',vals:[0.509,0.499,0.445,0.488],d:3,why:[
-  'Equity financed just over half the balance — the strongest own-funds position of the period, though leverage was already material.',
-  'Assets and borrowing grew faster than equity, nudging the equity share just below one half.',
-  'The weakest year: current liabilities peaked at 20.0% of the balance and equity share fell to 44.5% — dependence on borrowed capital was highest.',
-  'Equity recovered to 48.8% as its nominal value reached 66,677 bln UZS (+16.6% vs 2021), but it still finances less than half the balance.']},
+  'Equity was 57,191 bln UZS, just above half the balance; net assets already exceeded charter capital by 35,655, mainly through retained earnings.',
+  'Equity grew to 59,387, but assets and borrowing grew faster, pushing autonomy just below the 0.50 norm.',
+  'The weakest year: liabilities jumped (current liabilities 27,129 bln UZS) while equity rose only to 60,177, so autonomy fell to 0.445 and leverage peaked at 1.25.',
+  'Equity recovered to 66,677 bln UZS, helped by retained profit and the state recapitalisation of 976 bln UZS in August 2024, but liabilities had grown faster since 2021, leaving autonomy at 0.488 — still below norm. FX exposure also hurt: net USD exposure reached −54,805 bln UZS.']},
  {id:'z',label:'Altman Z-score (critical 1.23)',vals:zVals,d:2,why:[
-  'Already in the crisis zone: negative own working capital (−43,934 bln UZS) and low liquidity drag the five-factor model below 1.23.',
-  'Revenue grew strongly, but liquidity and working capital did not improve, so Z barely moved — sales growth alone does not fix the balance sheet.',
-  'The dip year: equity share fell to 44.5% and leverage rose, outweighing the one-year liquidity improvement.',
-  'A slight recovery on revenue and equity growth, yet Z=0.99 remains below 1.23 because liquidity collapsed and own working capital reached −59,183 bln UZS.']},
+  'Z=0.85, already crisis-zone: K₁ was −0.04 (negative net working capital) and profitability was modest (K₂=0.05, K₃=0.06), despite K₄=1.04 and K₅=0.22.',
+  'Z fell to 0.73 because K₁ worsened to −0.06 and profit ratios halved (K₂=0.02, K₃=0.03); revenue growth (K₅=0.24) could not offset weaker working capital and earnings. Som depreciation (+9.9% USD in 2023) also created FX losses on foreign-currency debt.',
+  'The minimum, Z=0.60: K₂≈0.00 and K₃=0.01 (near-zero asset profitability) plus K₄ down to 0.80 outweighed a temporarily positive K₁=0.01 from the 2023 current-asset spike.',
+  'Z recovered only to 0.73: K₂/K₃ improved to 0.04 and K₅ to 0.25, but K₁ plunged to −0.11 as own working capital reached −59,183 bln UZS, keeping the company in the crisis zone.']},
  {id:'lta',label:'Long-term assets, % of balance',vals:bal.Assets[0][2],d:1,suffix:'%',why:[
-  'Nine tenths of assets are long-term: a highly capital-intensive oil & gas business with little flexibility to convert assets into cash.',
-  'Barely changed — investment in fixed and long-term assets kept pace with balance-sheet growth.',
-  'The share fell only because current assets and assets held for sale (3.6%) temporarily grew — a reclassification effect, reversed the next year.',
-  'Back to 92.1%: non-current assets grew 24.5% over 2021–2024 to 125,860 bln UZS, while liquid assets shrank — the core structural problem.']},
+  'Exploration, drilling, pipelines and processing capacity make the sector capital-intensive: non-current assets were 101,125 bln UZS, including fixed assets of 70,007.',
+  'Non-current assets rose to 106,081 bln UZS, led by investments in joint ventures/associates (21,148 → 24,472), while the share eased only because the balance grew.',
+  'The share fell to 75.6% mainly through denominator effects: current assets temporarily spiked (related-party loans, indemnification asset, held-for-sale assets), not because long-term assets shrank much (102,191 bln UZS).',
+  'Non-current assets jumped to 125,860 bln UZS (92.1%), driven by JV/associate investments more than doubling since 2021 to 46,657 (34.1% of balance); fixed-asset share fell 62.3% → 54.2%. Funds were locked into illiquid projects.']},
  {id:'cl',label:'Current liabilities, % of balance',vals:bal.Liabilities[2][2],d:1,suffix:'%',why:[
-  'Short-term debts were 14.3% of the balance — already above current assets, creating the liquidity deficit.',
-  'Short-term borrowing kept rising faster than liquid assets, deepening the maturity mismatch.',
-  'Peak short-term dependence at 20.0% of the balance; only the simultaneous jump in current assets kept the current ratio at 1.05.',
-  'Share eased to 18.4%, but nominal current liabilities grew 57.2% over the period and liquid assets fell — payment pressure intensified.']}
+  'Current liabilities were 16,004 bln UZS; loans due within one year were 16.2% of all loans, already above current assets.',
+  'The maturity profile shortened: loans due in under one year rose to 9,314 bln UZS and total financial obligations to 63,781, pressuring liquidity.',
+  'Peak share (20.0%): current liabilities reached 27,129 bln UZS, including financial guarantees of 9,158; other financial obligations also surged in the maturity table.',
+  'Share eased to 18.4%, but nominal current liabilities were +57.2% vs 2021; short-term loans doubled to 13,485 bln UZS, loans over five years collapsed to 3.5% of loans, and sub-investment ratings (Fitch BB−, S&P B+) raised refinancing cost.']}
 ];
 function animateNum(elm,to,d,suffix=''){const from=parseFloat(elm.dataset.v||0);const t0=performance.now(),dur=750;
  function step(t){const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);elm.textContent=fmt(from+(to-from)*e,d)+suffix;if(k<1)requestAnimationFrame(step);else elm.dataset.v=to}
@@ -265,13 +269,13 @@ drawRev=function(){const c=document.getElementById('revChart');c.innerHTML='';co
   b.className=revHidden.has(si)?'off':'';b.title='Click to show/hide segment';
   b.onclick=()=>{revHidden.has(si)?revHidden.delete(si):revHidden.add(si);drawRev()};lg.appendChild(b)})};
 const segWhy={
- 'Refined oil & gas products':'The largest segment throughout. Its 2022 surge (+4,291 bln UZS) drove total growth; by 2024 it plateaued, so growth had to come from elsewhere.',
- 'Gas sales':'Volatile: fell in 2022, then recovered two years in a row and became the main growth driver in 2024 (+685 bln UZS).',
- 'Petrochemical products':'Broadly flat around 1.8–2.1 trillion UZS — stable, but too small to change the overall picture.',
- 'Tolling raw-material processing':'Steady growth every year, almost doubling over the period — processing third-party raw materials is a rising, lower-risk income line.',
- 'Tolling oil processing':'Tiny but growing segment; even doubling would not move total revenue materially.',
- 'Gas transportation':'Collapsed from 329 to 85 bln UZS — transport income largely disappeared, increasing reliance on product and gas sales.',
- 'Other products':'Small and unstable, peaking in 2022; not a strategic driver.'};
+ 'Refined oil & gas products':'Largest segment, share 46.4% → 53.5% (9,618 → 15,151 bln UZS, +57.5%). Unlike regulated gas, refined products are sold at market/exchange prices; the 2022 jump drove total growth, then the segment plateaued in 2024 (−167).',
+ 'Gas sales':'Second segment (8,130 → 9,587 bln UZS, +17.9%) but volatile: down in 2022, recovering in 2023–2024. Prices are tariff-regulated and related-party sales were 29% of the segment in 2021 and 20% in 2024, limiting flexibility.',
+ 'Petrochemical products':'Broadly flat and slightly down over the period (1,832 → 1,804 bln UZS, −1.5%), peaking in 2022; too small and stagnant to offset pressure elsewhere.',
+ 'Tolling raw-material processing':'Grew every year, 648 → 1,267 bln UZS (+95.5%): processing third-party raw materials became a rising income line, though still under 5% of revenue.',
+ 'Tolling oil processing':'Small but growing, 93 → 164 bln UZS (+76.3%); strategically minor for total revenue.',
+ 'Gas transportation':'Collapsed 329 → 85 bln UZS (−74.2%), removing a former income line and increasing dependence on refined-product and gas sales. The thesis records the fall without attributing a single operational cause.',
+ 'Other products':'Small and unstable (301 → 263 bln UZS, −12.6%, with a 2022 peak of 511); not a strategic driver.'};
 function openSegment(si,i){setYear(i,false);const[name,,vals]=segs[si];const c=changeText(vals,i,0);
  openDetail({tag:'Revenue segment · '+years[i],title:name,value:fmt(vals[i])+' bln UZS',change:c.change,changeText:c.text,
  why:segWhy[name],chips:[`Share of revenue: ${(vals[i]/totals[i]*100).toFixed(1)}%`,`Total revenue ${years[i]}: ${fmt(totals[i])} bln UZS`],
@@ -285,10 +289,10 @@ drawLiq=function(){const c=document.getElementById('liqChart');c.innerHTML='';co
   txt(s,x+31,272-h,v.toFixed(2),'middle',14,'#16283f',750);txt(s,x+31,304,years[i])});
  el('line',{x1:50,y1:280,x2:500,y2:280,stroke:'#b9c9dc'},s);c.appendChild(s)};
 const liqWhy=[
- 'Current assets (9.9% of balance) covered only part of current liabilities (14.3%): the maturity structure was already unbalanced.',
- 'Current liabilities rose to 15.2% while liquid assets lagged — every ratio weakened or stagnated.',
- 'A one-year improvement as current assets and assets held for sale jumped to 24.4% of the balance; the thesis shows it did not persist.',
- 'Current assets fell to 7.8% of the balance against 18.4% current liabilities — the liquidity deficit became acute.'];
+ 'A1 (2,428) < P1 (6,691), A2 (4,244) < P2 (9,313) and A3 (4,482) << P3 (39,084): no absolute-liquidity condition held because cash was low and non-current assets were partly debt-financed.',
+ 'Short-term loans and P2 rose (P2 9,313 → 9,980 bln UZS) while cash cover did not keep pace; current and quick ratios weakened or stagnated below norms.',
+ 'Ratios improved only temporarily: A2 jumped to 13,237 bln UZS on loans to related parties (7,558) and A3 to 18,048 on an indemnification asset (9,143) and held-for-sale assets (4,887), yet P2 was still higher at 19,515 and absolute liquidity fell to 0.07 as cash dropped to 960.',
+ 'The 2023 support reversed: A2 fell to 4,276 and A3 to 4,321 bln UZS, cash was only 1,283, while P2 reached 17,453 on short-term loans of 13,485 — payment gaps widened to A1−P1 −5,491 and A2−P2 −13,177 bln UZS.'];
 function openLiq(li,i){setYear(i,false);const[name,vals,norm,nl]=liq[li];const c=changeText(vals,i,2);
  openDetail({tag:'Liquidity · '+years[i],title:name,value:vals[i].toFixed(2),change:c.change,changeText:c.text,
  why:liqWhy[i]+(vals[i]>=norm?' This year reaches the lower norm bound.':' It stays below the norm, so short-term obligations are not fully covered by liquid assets.'),
@@ -316,26 +320,26 @@ drawBal=function(){const c=document.getElementById('balChart');c.innerHTML='';co
   b.className=balHidden.has(balMode+bi)?'off':'';b.title='Click to show/hide';
   b.onclick=()=>{const k=balMode+bi;balHidden.has(k)?balHidden.delete(k):balHidden.add(k);drawBal()};lg.appendChild(b)})};
 const balWhy={
- 'Long-term assets':'Capital intensity: refineries, fields and infrastructure dominate. Non-current assets grew 24.5% in 2021–2024, locking funds into illiquid assets.',
- 'Current assets':'The liquid cushion is thin and unstable — the 2023 spike reversed in 2024, which is exactly why liquidity ratios crashed.',
- 'Assets held for sale':'Appeared only in 2023 (3.6%): assets prepared for disposal temporarily flattered liquidity that year.',
- 'Equity':'Own funds grew to 66,677 bln UZS, but the balance grew faster, so the equity share fell from 50.9% to 48.8%.',
- 'Long-term liabilities':'Stable around one third of the balance; nominal growth was +14.7% over the period.',
- 'Current liabilities':'The fastest-growing funding source (+57.2% nominally): short-term debt financed long-term assets — a maturity mismatch.'};
+ 'Long-term assets':'Capital intensity plus a shift into joint projects: JV/associate investments rose 21,148 → 46,657 bln UZS (18.8% → 34.1% of balance), while fixed assets grew only 70,007 → 74,053 and their share fell 62.3% → 54.2%.',
+ 'Current assets':'Thin and unstable: 11,154 → 10,686 bln UZS overall, cash halved 2,217 → 1,283, receivables were flat (3,131 → 3,124) and inventories rose to 3,490. The 2023 spike (28,174) came from related-party loans and an indemnification asset, then reversed.',
+ 'Assets held for sale':'Zero in 2021, 1,811 bln UZS in 2022, 4,887 in 2023 and only 125 in 2024 — disposals/reclassification temporarily flattered 2023 liquidity.',
+ 'Equity':'Equity grew 57,191 → 66,677 bln UZS (+16.6%), mainly retained earnings (charter capital was almost flat) plus a 976 bln UZS state contribution in August 2024; liabilities grew faster, so the share fell 50.9% → 48.8%.',
+ 'Long-term liabilities':'Nominal growth 39,084 → 44,836 bln UZS (+14.7%) but share fell 34.8% → 32.8% as debt shifted short-term; loans over five years collapsed from 46.8% to 3.5% of loans.',
+ 'Current liabilities':'Fastest-growing funding: 16,004 → 25,158 bln UZS (+57.2%). Short-term loans doubled to 13,485 and trade payables reached 7,705, financing long-term assets with short-term money — the core maturity mismatch.'};
 function openBal(bi,i){setYear(i,false);const[name,,vals]=bal[balMode][bi];const c=changeText(vals,i,1,'%');
  openDetail({tag:balMode+' structure · '+years[i],title:name,value:vals[i].toFixed(1)+'% of balance',change:c.change,changeText:c.text,
  why:balWhy[name],chips:[`2021: ${vals[0].toFixed(1)}%`,`2024: ${vals[3].toFixed(1)}%`],yearIdx:i,onYear:j=>openBal(bi,j)});drawBal()}
 /* Measures + effect clicks */
 const measures=[
- {t:'Receivables factoring',v:'1,604 bln UZS',why:'Selling receivables via NBU with a 90% advance converts frozen receivables into cash immediately: net inflow 1,502.9 bln UZS after the 6.3% commission, cutting cash gaps and current liabilities.',chips:['90% advance','6.3% commission','Net inflow 1,502.9 bln UZS']},
- {t:'Loan prolongation',v:'7,794 bln UZS',why:'Moving 1–2 year loans to 3–5 years at 9% p.a. fixes the maturity mismatch: the short-term share falls from 33% to 26% and interest saving is about 466 bln UZS.',chips:['Short-term share 33% → 26%','Saving ≈466 bln UZS','Rate 9% p.a.']},
- {t:'Recapitalisation',v:'2,000 bln UZS',why:'An additional state contribution lifts equity from 66,677 to 68,677 bln UZS, restoring autonomy to about 0.50 and reducing leverage from 1.05 to about 1.02.',chips:['Equity 66,677 → 68,677','Autonomy ≈0.50','Leverage ≈1.02']}];
+ {t:'Receivables factoring',v:'1,604 bln UZS',why:'Targets receivables quality, a key liquidity constraint: of 5,356 bln UZS trade receivables in 2024, 725 was overdue over 90 days with 100% expected credit losses, so only the liquid part is factored (146 + 216 overdue up to 60 days + 30% of non-overdue 4,141). Via NBU at a 90% advance and 6.3% commission, net cash inflow is 1,502.9 bln UZS; receivables turnover rises 6.37 → 9.10× and collection period falls 56.5 → 39.6 days.',chips:['90% advance','6.3% commission','Net inflow 1,502.9 bln UZS','Collection 56.5 → 39.6 days']},
+ {t:'Loan prolongation',v:'7,794 bln UZS',why:'Prevents a maturity cliff: loans due in 1–2 years (7,794 bln UZS) would automatically become current in 2025–2026. Extending them to 3–5 years does not cut total debt, but keeps the cash in turnover; at the 5.98% capitalisation rate annual interest is about 466 bln UZS — the price of avoiding principal repayment pressure.',chips:['1–2 yrs → 3–5 yrs','Rate 5.98% p.a.','Interest ≈466 bln UZS/yr']},
+ {t:'Recapitalisation',v:'2,000 bln UZS',why:'Fixes the equity shortfall directly: autonomy was 0.488 vs the 0.50 norm, requiring +1,658.5 bln UZS of equity. A further 2,000 state contribution follows the August 2024 precedent (976 bln UZS, state owns 99.9%, Decree PP-4664), via cash or debt conversion, lifting equity to 68,677 and autonomy to 0.503 without new borrowing.',chips:['Equity 66,677 → 68,677','Autonomy 0.488 → 0.503','Precedent: 976 in Aug 2024']}];
 document.querySelectorAll('tr[data-measure]').forEach(tr=>{tr.title='Click for why';
  tr.addEventListener('click',()=>{const m=measures[+tr.dataset.measure];
   openDetail({tag:'Proposed measure',title:m.t,value:m.v,why:m.why,chips:m.chips})})});
 (function(){const c=document.getElementById('effChart');c.innerHTML='';
- const data=[['Absolute liquidity',0.09,0.33],['Quick liquidity',0.26,0.48],['Current liquidity',0.42,0.73],['Autonomy',0.49,0.50],['Leverage',1.05,1.02]];
- const effWhy=['Factoring cash inflow raises the most liquid assets, so absolute liquidity almost quadruples.','Receivables become cash and short-term debt is prolonged, lifting quick coverage.','All three measures together raise current coverage from 0.42 to 0.73 — still below the norm of 1, so further steps are needed.','Recapitalisation restores equity to about half the balance.','More equity and longer maturities reduce dependence on borrowed capital.'];
+ const data=[['Absolute liquidity',0.09,0.23],['Quick liquidity',0.26,0.39],['Current liquidity',0.42,0.66],['Autonomy',0.49,0.50],['Leverage',1.05,1.02]];
+ const effWhy=['Factoring plus recapitalisation lift most-liquid assets A1 2,214 → 5,716.9 bln UZS, so absolute liquidity enters the 0.1–0.4 norm for the first time.','Receivables become cash and 7,794 bln UZS of debt is prolonged, but quick liquidity (0.39) stays below the 0.8–1 norm.','All three measures raise current coverage 0.42 → 0.66 and halve the A2−P2 gap, yet it remains below 1 and S(0;0;1) persists — tension falls, stability is not fully restored.','Recapitalisation lifts autonomy 0.488 → 0.503, just above the 0.50 norm.','More equity and longer maturities cut leverage, but own working capital stays negative (−59,183 → −57,183 bln UZS).'];
  const s=svg(760,340),max=1.2;
  data.forEach(([n,a,b],i)=>{const x=60+i*140;
   [[a,'#b9c9dc','Before'],[b,'#1b2a4a','After']].forEach(([v,col,lab],j)=>{const h=v/max*250;

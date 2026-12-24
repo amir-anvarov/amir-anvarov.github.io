@@ -144,22 +144,50 @@ section[id],header[id]{scroll-margin-top:158px}
 .kpi b.period{white-space:nowrap;font-size:clamp(14.5px,1.35vw,19px)}
 .kpi span{overflow-wrap:break-word}
 @media(max-width:760px){.yearbar .hint{display:none}.yearbar button{padding:9px 14px}.yearbar button.period-tab{padding:9px 16px}.kpis{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}.kpi b{font-size:clamp(16px,4.6vw,21px)}.kpi b.period{font-size:clamp(13.5px,3.9vw,17px)}}
+
+/* === Ergonomics fix: always-visible Whole period, Recommendations, bigger Key figures === */
+.wrap{width:min(1340px,96vw)}
+.glass{padding:34px 40px;margin-bottom:18px}
+.kpis{grid-template-columns:repeat(3,1fr);gap:18px}
+.kpi{min-height:168px;padding:26px 24px;display:flex;flex-direction:column;justify-content:center}
+.kpi b{font-size:clamp(24px,2.2vw,34px)}
+.kpi b.period{font-size:clamp(20px,1.8vw,28px)}
+.kpi span{font-size:15px}
+.tilegrid,.findgrid,.measuregrid,.cgrid{gap:16px}
+.cgrid{grid-template-columns:repeat(4,1fr)}
+/* Year buttons: text colour never depends on the sliding pill */
+.yearbar button{color:#16283f!important}
+.yearbar button:hover{color:#16283f!important;background:rgba(255,255,255,.88)!important}
+.yearbar button.on{color:#fff!important;background:linear-gradient(145deg,#34527d,#16283f)!important;box-shadow:0 10px 24px rgba(22,40,63,.32),inset 0 1px 0 rgba(255,255,255,.45)}
+.yearbar button.period-tab{background:linear-gradient(145deg,#243a5e,#101f36)!important;color:#fff!important;border:2px solid #d9b45c!important;font-weight:900;letter-spacing:.01em;box-shadow:0 12px 28px rgba(22,40,63,.38),inset 0 1px 0 rgba(255,255,255,.5)}
+.yearbar button.period-tab:hover{background:linear-gradient(145deg,#34527d,#16283f)!important;color:#fff!important}
+.yearbar button.period-tab.on{background:linear-gradient(145deg,#3d6390,#16283f)!important;color:#fff!important;border-color:#f0cd72!important;outline:3px solid rgba(217,180,92,.45);outline-offset:2px}
+.yearbar button.period-tab:focus-visible,.yearbar button:focus-visible{outline:3px solid #3d6390;outline-offset:2px}
+.topnav button:hover{color:#16283f}
+.topnav button.on{color:#fff}
+.recgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.recgrid .tile{min-height:230px}
+.recgrid .vol{font-size:28px;font-weight:850;letter-spacing:-.03em;margin:6px 0}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(2,1fr)}.cgrid{grid-template-columns:repeat(3,1fr)}.recgrid{grid-template-columns:1fr}}
+@media(max-width:640px){.wrap{width:94vw}.glass{padding:22px}.kpis{grid-template-columns:1fr}.kpi{min-height:130px}.cgrid{grid-template-columns:repeat(2,1fr)}}
+.topnav button:hover{background:rgba(255,255,255,.92)!important;color:#16283f!important}.topnav button.on{background:linear-gradient(145deg,#34527d,#16283f)!important;color:#fff!important}
 </style></head><body><div class="wrap">
 <a class="back" href="../index.html#research">← Back to homepage</a>
-<section class="glass contents" id="contents"><h2>Contents · What we studied</h2><p class="clead">Ten stops, one story: how Uzbekneftegaz earned, borrowed and held up in 2021–2024. Click any item to jump straight there.</p><div class="cgrid">
+<section class="glass contents" id="contents"><h2>Contents · What we studied</h2><p class="clead">Eleven stops, one story: how Uzbekneftegaz earned, borrowed and held up in 2021–2024. Click any item to jump straight there.</p><div class="cgrid">
 <button class="citem" data-go="overview"><span class="n">1</span><span><b>Overview</b><span>Case, author, supervisor</span></span></button>
 <button class="citem" data-go="keyfigures"><span class="n">2</span><span><b>Key figures</b><span>2021–2024 at a glance</span></span></button>
-<button class="citem" data-go="why"><span class="n">3</span><span><b>Why it matters</b><span>Goal &amp; four tasks</span></span></button>
+<button class="citem" data-go="why"><span class="n">3</span><span><b>Why it matters</b><span>Goal of the study</span></span></button>
 <button class="citem" data-go="revenue"><span class="n">4</span><span><b>Revenue</b><span>Seven segments, mix shift</span></span></button>
 <button class="citem" data-go="liquidity"><span class="n">5</span><span><b>Liquidity</b><span>Ratios vs norms</span></span></button>
 <button class="citem" data-go="altman"><span class="n">6</span><span><b>Altman Z</b><span>Bankruptcy-risk model</span></span></button>
 <button class="citem" data-go="balance"><span class="n">7</span><span><b>Balance structure</b><span>Assets &amp; funding mix</span></span></button>
 <button class="citem" data-go="measures"><span class="n">8</span><span><b>Measures</b><span>Three fixes, modelled effect</span></span></button>
-<button class="citem" data-go="findings"><span class="n">9</span><span><b>Main findings</b><span>Eight conclusions</span></span></button>
-<button class="citem" data-go="methodology"><span class="n">10</span><span><b>Methodology</b><span>Absolute · relative · integral</span></span></button>
+<button class="citem" data-go="recommendations"><span class="n">9</span><span><b>Recommendations</b><span>What to do next</span></span></button>
+<button class="citem" data-go="findings"><span class="n">10</span><span><b>Main findings</b><span>Eight conclusions</span></span></button>
+<button class="citem" data-go="methodology"><span class="n">11</span><span><b>Methodology</b><span>Absolute · relative · integral</span></span></button>
 </div></section>
 <nav class="topnav" id="topNav" aria-label="Thesis sections"><div class="pilltrack" id="navTrack"><span class="glasspill"></span>
-<button data-target="overview" class="on">Overview</button><button data-target="revenue">Revenue</button><button data-target="liquidity">Liquidity</button><button data-target="altman">Altman Z</button><button data-target="balance">Balance</button><button data-target="measures">Measures</button><button data-target="findings">Findings</button><button data-target="methodology">Methodology</button>
+<button data-target="overview" class="on">Overview</button><button data-target="revenue">Revenue</button><button data-target="liquidity">Liquidity</button><button data-target="altman">Altman Z</button><button data-target="balance">Balance</button><button data-target="measures">Measures</button><button data-target="recommendations">Recommendations</button><button data-target="findings">Findings</button><button data-target="methodology">Methodology</button>
 </div></nav>
 <header class="glass" id="overview">
 <h2>Bachelor's Thesis · Interactive Presentation</h2>
@@ -182,14 +210,10 @@ section[id],header[id]{scroll-margin-top:158px}
 <div class="kpi"><b>−43,934 → <span class="down">−59,183</span></b><span>Own working capital, bln UZS</span></div>
 </div></section>
 
-<section class="glass" id="why"><h2>Why it matters · Goal &amp; tasks</h2>
+<section class="glass" id="why"><h2>Why it matters · Goal</h2>
 <div class="tilegrid">
 <article class="tile wide"><span class="tag">Why it matters</span><h3>Solvency · competitiveness · investment attractiveness</h3><p>Financial stability determines whether the company can pay, compete and attract investment.</p><div class="chips"><span>Presidential Decree PP-4664</span><span>04.04.2020</span><span>Oil &amp; gas industry</span></div></article>
 <article class="tile wide"><span class="tag">Goal</span><h3>Strengthen Uzbekneftegaz JSC</h3><p>Develop practical recommendations to strengthen the financial stability of Uzbekneftegaz JSC.</p><div class="chips"><span>Case study</span><span>2021–2024</span></div></article>
-<article class="tile"><span class="num">1</span><h3>Theory &amp; indicators</h3><p>Define financial stability and build the indicator system.</p></article>
-<article class="tile"><span class="num">2</span><h3>Comprehensive analysis</h3><p>Analyse the financial condition in 2021–2024.</p><div class="chips"><span>2021</span><span>2022</span><span>2023</span><span>2024</span></div></article>
-<article class="tile"><span class="num">3</span><h3>Key factors</h3><p>Identify what drives financial stability.</p></article>
-<article class="tile"><span class="num">4</span><h3>Recommendations</h3><p>Turn the findings into practical measures.</p></article>
 </div></section>
 
 
@@ -217,6 +241,16 @@ section[id],header[id]{scroll-margin-top:158px}
 </div>
 <div style="height:16px"></div><div id="effChart"></div><div class="legend"><span><i style="background:#b9c9dc"></i>Before</span><span><i style="background:#1b2a4a"></i>After measures</span></div>
 <div class="insight"><span class="itag">Combined effect</span><div><p>Liquidity improves across the board and autonomy reaches the norm — but stability type S(0;0;1) remains.</p><div class="chips"><span>Absolute 0.09 → 0.23</span><span>Quick 0.26 → 0.39</span><span>Current 0.42 → 0.66</span><span>Autonomy 0.49 → 0.50</span><span>Leverage 1.05 → 1.02</span></div></div></div></section>
+
+<section class="glass" id="recommendations"><h2>Recommendations</h2>
+<div class="recgrid">
+<article class="tile"><span class="num">1</span><h3>Factor receivables</h3><div class="vol">1,604 <small>bln UZS</small></div><p>Sell liquid receivables via NBU factoring (90% advance, 6.3% commission) to release cash trapped in settlements and cut cash gaps.</p><div class="chips"><span>Net inflow 1,502.9</span><span>Absolute liquidity 0.09 → 0.23</span></div></article>
+<article class="tile"><span class="num">2</span><h3>Prolong loans</h3><div class="vol">7,794 <small>bln UZS</small></div><p>Move loans due in 1–2 years to 3–5 years at 5.98% p.a., so repayments stop draining working capital every year.</p><div class="chips"><span>Interest ≈466 / yr</span><span>Current liquidity 0.42 → 0.66</span></div></article>
+<article class="tile"><span class="num">3</span><h3>Recapitalise equity</h3><div class="vol">2,000 <small>bln UZS</small></div><p>Additional state contribution lifts equity and brings autonomy back to the normative level.</p><div class="chips"><span>Equity 66,677 → 68,677</span><span>Autonomy 0.488 → 0.503</span></div></article>
+<article class="tile"><span class="tag">Practical</span><h3>Collect overdue receivables</h3><p>Tighten settlement discipline with related parties and buyers; overdue debt over 90 days (725 bln UZS) should not be allowed to grow.</p><div class="chips"><span>Overdue &gt;90d: 725</span><span>Cash discipline</span></div></article>
+<article class="tile"><span class="tag">Practical</span><h3>Rebalance maturities</h3><p>Stop funding long-term JV investments with short-term loans: match loan maturity to project payback and rebuild the long-term share of debt.</p><div class="chips"><span>&lt;1 yr loans: 32.8%</span><span>&gt;5 yr loans: 3.5%</span></div></article>
+<article class="tile"><span class="tag">Practical</span><h3>Watch the honest limit</h3><p>Even after all measures, stability type S(0;0;1) remains — recommendations reduce tension, but full stability needs sustained profit and equity growth.</p><div class="chips"><span>S(0;0;1) remains</span><span>Altman Z still &lt; 1.23</span></div></article>
+</div></section>
 
 <section class="glass" id="findings"><h2>Main findings</h2><div class="findgrid"><article class="tile"><span class="num">1</span><h3>Four industry drivers</h3><p>Regulated gas tariffs vs market-priced refined products; currency mismatch (foreign-currency debt, som revenue, 93.1% domestic in 2024); high capital intensity; 99.9% state ownership — support and constraint at once.</p><div class="chips"><span>Tariffs</span><span>FX mismatch</span><span>Capital intensity</span><span>State 99.9%</span></div></article><article class="tile"><span class="num">2</span><h3>Revenue grew, mix shifted</h3><p>Growth was led by refined oil &amp; gas products, whose share rose from 46.4% to 53.5%; gas transportation collapsed.</p><div class="chips"><span>20,716 → 28,321</span><span>Refined share 53.5%</span><span>Gas transport 329 → 85</span></div></article><article class="tile"><span class="num">3</span><h3>Assets locked in projects</h3><p>Non-current assets grew mainly via JV/associate investments, while cash almost halved.</p><div class="chips"><span>Non-current 101,125 → 125,860</span><span>JV investments 21,148 → 46,657</span><span>Cash 2,217 → 1,283</span></div></article><article class="tile"><span class="num">4</span><h3>Debt went short-term</h3><p>Loans due within a year doubled their share; long loans nearly vanished; current liabilities jumped.</p><div class="chips"><span>&lt;1 yr: 16.2% → 32.8%</span><span>&gt;5 yrs: 46.8% → 3.5%</span><span>Current liab. +57.2%</span></div></article><article class="tile"><span class="num">5</span><h3>Own working capital deeply negative</h3><p>Non-current assets grew faster than equity; stability type mainly S(0;0;1) — unstable, with a temporary S(0;1;1) in 2023.</p><div class="chips"><span>−43,934 → −59,183</span><span>S(0;0;1) unstable</span></div></article><article class="tile"><span class="num">6</span><h3>Liquidity weakened</h3><p>By 2024 all ratios were far below norms; no absolute-liquidity condition held in any year. Overdue receivables also trap cash.</p><div class="chips"><span>Current 0.42</span><span>Quick 0.26</span><span>Absolute 0.09</span><span>Overdue &gt;90d: 725</span></div></article><article class="tile"><span class="num">7</span><h3>Altman Z: crisis zone throughout</h3><p>Negative net working capital (K₁) and weak asset profitability (K₂, K₃) kept Z below 1.23 every year.</p><div class="chips"><span>0.85 · 0.73 · 0.60 · 0.73</span><span>Critical 1.23</span></div></article><article class="tile"><span class="num">8</span><h3>Measures help, not cure</h3><p>Factoring, prolongation and recapitalisation lift liquidity and autonomy — but S(0;0;1) remains: tension falls, stability is not fully restored.</p><div class="chips"><span>Current 0.42 → 0.66</span><span>Autonomy 0.488 → 0.503</span></div></article></div></section>
 

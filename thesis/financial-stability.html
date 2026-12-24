@@ -126,6 +126,24 @@ section[id],header[id]{scroll-margin-top:158px}
 @media(max-width:1000px){.cgrid{grid-template-columns:repeat(3,1fr)}.introgrid{grid-template-columns:1fr}.measuregrid{grid-template-columns:1fr}}
 @media(max-width:760px){.cgrid{grid-template-columns:repeat(2,1fr)}.findgrid{grid-template-columns:1fr}}
 @media(max-width:480px){.cgrid{grid-template-columns:1fr}}
+
+/* === Fix: whole-period visibility, KPI one-line numbers === */
+.yearbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:10px 14px}
+.yearbar::-webkit-scrollbar{display:none}
+.yearbar strong{flex:0 0 auto}
+.yearbar .pilltrack{flex:1 1 auto;display:inline-flex;align-items:center;gap:2px;min-width:min-content}
+.yearbar button{white-space:nowrap;flex:0 0 auto;padding:10px 18px;font-size:14.5px}
+.yearbar button.period-tab{margin-left:8px;padding:10px 22px;border:2px solid rgba(52,82,125,.55)!important;background:rgba(255,255,255,.72);color:#16283f;font-weight:850;box-shadow:inset 0 1px 0 #fff,0 8px 20px rgba(22,40,63,.14)}
+.yearbar button.period-tab:hover{color:#fff}
+.yearbar button.on{color:#fff!important}
+.yearbar button.period-tab.on{background:transparent;color:#fff!important;border-color:rgba(255,255,255,.65)!important}
+.yearbar .hint{flex:0 0 auto;white-space:nowrap}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(195px,1fr))}
+.kpi{min-width:0;padding:18px 16px}
+.kpi b{white-space:nowrap;font-size:clamp(17px,1.65vw,23px);line-height:1.2}
+.kpi b.period{white-space:nowrap;font-size:clamp(14.5px,1.35vw,19px)}
+.kpi span{overflow-wrap:break-word}
+@media(max-width:760px){.yearbar .hint{display:none}.yearbar button{padding:9px 14px}.yearbar button.period-tab{padding:9px 16px}.kpis{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}.kpi b{font-size:clamp(16px,4.6vw,21px)}.kpi b.period{font-size:clamp(13.5px,3.9vw,17px)}}
 </style></head><body><div class="wrap">
 <a class="back" href="../index.html#research">← Back to homepage</a>
 <section class="glass contents" id="contents"><h2>Contents · What we studied</h2><p class="clead">Ten stops, one story: how Uzbekneftegaz earned, borrowed and held up in 2021–2024. Click any item to jump straight there.</p><div class="cgrid">
@@ -151,7 +169,7 @@ section[id],header[id]{scroll-margin-top:158px}
 <article class="tile"><span class="tag">Case study</span><h3>Uzbekneftegaz JSC · 2021–2024</h3><p>Revenue and balance structure, liquidity groups, stability ratios and the Altman Z-score.</p><div class="chips"><span>4 years</span><span>7 revenue segments</span><span>3 measures</span></div></article>
 <article class="tile"><span class="tag">Whole period</span><h3>Year by year — or all at once</h3><p>Switch single years, or pick <strong>Whole period 2021–2024</strong> for total change and CAGR.</p><div class="chips"><span>2021 → 2024</span><span>Total change</span><span>CAGR / yr</span></div></article>
 </div>
-<div class="meta"><span>Amir Anvarov</span><span>Group UEE-22-07</span><span>Branch of the University of Oil and Gas (NRU) named after I.M. Gubkin, Tashkent</span><span>Supervisor: Assoc. Prof. Olga E. Otto</span><span>Tashkent, 2026</span></div>
+<div class="meta"><span>Amir Anvarov</span><span>Branch of the University of Oil and Gas (NRU) named after I.M. Gubkin, Tashkent</span><span>Supervisor: Assoc. Prof. Olga E. Otto</span><span>Tashkent, 2026</span></div>
 </header>
 
 <div class="yearbar" id="yearBar"><strong>Period</strong><span class="pilltrack" id="yearTrack"><span class="glasspill"></span></span></div>
@@ -351,7 +369,7 @@ function movePill(track,btn){if(!track||!btn)return;const pill=track.querySelect
 const yb=document.getElementById('yearBar'),yt=document.getElementById('yearTrack');
 years.forEach((y,i)=>{const b=document.createElement('button');b.textContent=y;b.onclick=()=>setYear(i);
  b.addEventListener('mouseenter',()=>movePill(yt,b));yt.appendChild(b)});
-const periodBtn=document.createElement('button');periodBtn.textContent='Whole period 2021–2024';periodBtn.onclick=()=>setYear(4);
+const periodBtn=document.createElement('button');periodBtn.textContent='Whole period 2021–2024';periodBtn.className='period-tab on';periodBtn.onclick=()=>setYear(4);
 periodBtn.addEventListener('mouseenter',()=>movePill(yt,periodBtn));yt.appendChild(periodBtn);
 yt.addEventListener('mouseleave',()=>movePill(yt,yt.querySelectorAll('button')[selYear]));
 const navTrack=document.getElementById('navTrack'),navBtns=[...navTrack.querySelectorAll('button')];

@@ -52,7 +52,7 @@ body::before{background:radial-gradient(700px 460px at 8% -5%,rgba(61,99,144,.30
 rect.bar,path.seg,circle.pt{transition:opacity .3s,filter .3s}
 rect.bar:hover,circle.pt:hover{filter:brightness(1.18) drop-shadow(0 6px 10px rgba(22,40,63,.35))}
 .dim{opacity:.38}.sel{stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 8px 14px rgba(22,40,63,.35))}
-table tr[data-measure]{cursor:pointer;transition:background .25s}table tr[data-measure]:hover{background:rgba(255,255,255,.65)}
+
 #tip{background:linear-gradient(155deg,rgba(36,58,94,.92),rgba(22,40,63,.88));backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.35);box-shadow:0 16px 36px rgba(22,40,63,.35);border-radius:14px;padding:10px 14px}
 #modalBack{position:fixed;inset:0;z-index:80;background:rgba(22,40,63,.34);backdrop-filter:blur(10px) saturate(1.3);-webkit-backdrop-filter:blur(10px) saturate(1.3);display:none;align-items:center;justify-content:center;padding:20px}
 #modalBack.open{display:flex}
@@ -105,20 +105,57 @@ section[id],header[id]{scroll-margin-top:158px}
 .methodgrid{grid-template-columns:repeat(3,1fr)}
 @media(max-width:900px){.tilegrid{grid-template-columns:repeat(2,1fr)}.methodgrid{grid-template-columns:1fr}.tile.wide{grid-column:span 2}}
 @media(max-width:560px){.tilegrid{grid-template-columns:1fr}.tile.wide{grid-column:span 1}section[id],header[id]{scroll-margin-top:142px}.yearbar{top:70px}}
+
+/* === Whole-period + contents + presentable text === */
+.contents{padding:24px 28px}
+.contents h2{margin-bottom:6px}.contents .clead{color:#52677e;font-size:14.5px;margin:0 0 16px}
+.cgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.citem{display:flex;gap:12px;align-items:flex-start;text-align:left;border:1px solid rgba(255,255,255,.92);background:linear-gradient(155deg,rgba(255,255,255,.85),rgba(255,255,255,.38));backdrop-filter:blur(18px) saturate(1.5);border-radius:16px;padding:14px;cursor:pointer;font:inherit;box-shadow:inset 0 1px 0 #fff,0 10px 24px rgba(22,40,63,.08);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.citem:hover{transform:translateY(-4px);box-shadow:inset 0 1px 0 #fff,0 20px 38px rgba(22,40,63,.15)}
+.citem .n{flex:0 0 auto;width:32px;height:32px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#34527d,#16283f);color:#fff;font-weight:850;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 8px 18px rgba(22,40,63,.28)}
+.citem b{display:block;font-size:14.5px;letter-spacing:-.01em}.citem span{color:#52677e;font-size:12.5px;line-height:1.4}
+.introgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px;margin-top:18px}
+.insight{display:flex;gap:14px;align-items:flex-start;margin-top:16px;border-radius:16px;padding:16px 18px;background:linear-gradient(155deg,rgba(255,255,255,.85),rgba(255,255,255,.38));backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgba(255,255,255,.92);box-shadow:inset 0 1px 0 #fff,0 12px 26px rgba(22,40,63,.08)}
+.insight .itag{flex:0 0 auto;font-size:11px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:linear-gradient(150deg,#34527d,#16283f);border-radius:999px;padding:7px 12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.insight p{margin:0;color:#33475f;font-size:14.5px;line-height:1.58}.insight .chips{margin-top:10px}
+.findgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.measuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:8px}
+.measure{cursor:pointer}.measure .vol{font-size:26px;font-weight:850;letter-spacing:-.03em;margin:6px 0}
+.kpi .period{font-size:21px}.kpi .cagr{display:inline-block;margin-top:8px;background:rgba(61,99,144,.10);border:1px solid rgba(61,99,144,.25);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;color:#243a5e}
+#modal .myears button.periodbtn{flex:1.6}
+@media(max-width:1000px){.cgrid{grid-template-columns:repeat(3,1fr)}.introgrid{grid-template-columns:1fr}.measuregrid{grid-template-columns:1fr}}
+@media(max-width:760px){.cgrid{grid-template-columns:repeat(2,1fr)}.findgrid{grid-template-columns:1fr}}
+@media(max-width:480px){.cgrid{grid-template-columns:1fr}}
 </style></head><body><div class="wrap">
 <a class="back" href="../index.html#research">← Back to homepage</a>
+<section class="glass contents" id="contents"><h2>Contents · What we studied</h2><p class="clead">Ten stops, one story: how Uzbekneftegaz earned, borrowed and held up in 2021–2024. Click any item to jump straight there.</p><div class="cgrid">
+<button class="citem" data-go="overview"><span class="n">1</span><span><b>Overview</b><span>Case, author, supervisor</span></span></button>
+<button class="citem" data-go="keyfigures"><span class="n">2</span><span><b>Key figures</b><span>2021–2024 at a glance</span></span></button>
+<button class="citem" data-go="why"><span class="n">3</span><span><b>Why it matters</b><span>Goal &amp; four tasks</span></span></button>
+<button class="citem" data-go="revenue"><span class="n">4</span><span><b>Revenue</b><span>Seven segments, mix shift</span></span></button>
+<button class="citem" data-go="liquidity"><span class="n">5</span><span><b>Liquidity</b><span>Ratios vs norms</span></span></button>
+<button class="citem" data-go="altman"><span class="n">6</span><span><b>Altman Z</b><span>Bankruptcy-risk model</span></span></button>
+<button class="citem" data-go="balance"><span class="n">7</span><span><b>Balance structure</b><span>Assets &amp; funding mix</span></span></button>
+<button class="citem" data-go="measures"><span class="n">8</span><span><b>Measures</b><span>Three fixes, modelled effect</span></span></button>
+<button class="citem" data-go="findings"><span class="n">9</span><span><b>Main findings</b><span>Eight conclusions</span></span></button>
+<button class="citem" data-go="methodology"><span class="n">10</span><span><b>Methodology</b><span>Absolute · relative · integral</span></span></button>
+</div></section>
 <nav class="topnav" id="topNav" aria-label="Thesis sections"><div class="pilltrack" id="navTrack"><span class="glasspill"></span>
 <button data-target="overview" class="on">Overview</button><button data-target="revenue">Revenue</button><button data-target="liquidity">Liquidity</button><button data-target="altman">Altman Z</button><button data-target="balance">Balance</button><button data-target="measures">Measures</button><button data-target="findings">Findings</button><button data-target="methodology">Methodology</button>
 </div></nav>
 <header class="glass" id="overview">
 <h2>Bachelor's Thesis · Interactive Presentation</h2>
 <h1>Analysis and Assessment of the Financial Stability of an Oil and Gas Enterprise</h1>
-<p class="sub">Click any number, bar or chart point to see <strong>why it happened</strong>. Case study of <strong>Uzbekneftegaz JSC</strong>, 2021–2024: revenue structure, balance-sheet structure, liquidity groups, financial-stability ratios and the Altman Z-score model — with three proposed measures and their modelled effect. Hover over any chart to see exact values; use the buttons to switch indicators.</p>
+<div class="introgrid">
+<article class="tile"><span class="tag">How to explore</span><h3>Click any number</h3><p>Every figure, bar and chart point opens a glass panel explaining <strong>why it happened</strong>.</p><div class="chips"><span>Hover = exact values</span><span>Click = causes</span></div></article>
+<article class="tile"><span class="tag">Case study</span><h3>Uzbekneftegaz JSC · 2021–2024</h3><p>Revenue and balance structure, liquidity groups, stability ratios and the Altman Z-score.</p><div class="chips"><span>4 years</span><span>7 revenue segments</span><span>3 measures</span></div></article>
+<article class="tile"><span class="tag">Whole period</span><h3>Year by year — or all at once</h3><p>Switch single years, or pick <strong>Whole period 2021–2024</strong> for total change and CAGR.</p><div class="chips"><span>2021 → 2024</span><span>Total change</span><span>CAGR / yr</span></div></article>
+</div>
 <div class="meta"><span>Amir Anvarov</span><span>Group UEE-22-07</span><span>Branch of the University of Oil and Gas (NRU) named after I.M. Gubkin, Tashkent</span><span>Supervisor: Assoc. Prof. Olga E. Otto</span><span>Tashkent, 2026</span></div>
 </header>
 
-<div class="yearbar" id="yearBar"><strong>Year</strong><span class="pilltrack" id="yearTrack"><span class="glasspill"></span></span></div>
-<section class="glass"><h2 id="kpiTitle">Key figures</h2><div class="kpis" id="kpiGrid">
+<div class="yearbar" id="yearBar"><strong>Period</strong><span class="pilltrack" id="yearTrack"><span class="glasspill"></span></span></div>
+<section class="glass" id="keyfigures"><h2 id="kpiTitle">Key figures</h2><div class="kpis" id="kpiGrid">
 <div class="kpi"><b>112,279 → 136,671</b><span>Balance-sheet total, bln UZS (<span class="up">+21.7%</span>)</span></div>
 <div class="kpi"><b>20,716 → 28,321</b><span>Total revenue, bln UZS (<span class="up">+36.7%</span>)</span></div>
 <div class="kpi"><b>0.70 → <span class="down">0.42</span></b><span>Current liquidity ratio (norm 1–2)</span></div>
@@ -140,38 +177,30 @@ section[id],header[id]{scroll-margin-top:158px}
 
 <section class="glass" id="revenue"><h2>Revenue by segment, bln UZS</h2>
 <div class="btns" id="revBtns"></div><div id="revChart"></div><div class="legend" id="revLegend"></div>
-<p class="note">Refined oil &amp; gas products remain the largest segment; gas sales recovered in 2024 after a dip in 2022. Total revenue grew from 20,716 to 28,321 bln UZS.</p></section>
+<div class="insight"><span class="itag">Insight</span><div><p><strong>Refined products lead</strong> throughout; gas sales dipped in 2022, then recovered by 2024.</p><div class="chips"><span>20,716 → 28,321 bln UZS</span><span>+36.7% over period</span><span>Largest: refined products</span></div></div></div></section>
 
 <div class="grid2">
 <section class="glass" id="liquidity"><h2>Liquidity ratios vs norm</h2>
 <div class="btns" id="liqBtns"></div><div id="liqChart"></div>
-<p class="note">All three ratios stay below normative levels throughout 2021–2024 and deteriorate by 2024 — the balance sheet does not meet absolute-liquidity conditions in any year.</p></section>
+<div class="insight"><span class="itag">Verdict</span><div><p>All three ratios stay <strong>below norms</strong> in every year and worsen by 2024.</p><div class="chips"><span>No absolute-liquidity year</span><span>2024: weakest</span></div></div></div></section>
 <section class="glass" id="altman"><h2>Altman Z-score (five-factor model)</h2><div id="zChart"></div>
-<p class="note">Z stays in the range 0.60–0.85, below the 1.23 critical level — the “crisis (unstable)” zone with a high probability of financial distress.</p></section>
+<div class="insight"><span class="itag">Risk zone</span><div><p>Z never leaves the <strong>crisis zone</strong>: high probability of financial distress throughout.</p><div class="chips"><span>Range 0.60–0.85</span><span>Critical level 1.23</span></div></div></div></section>
 </div>
 
 <section class="glass" id="balance"><h2>Balance-sheet structure, % of total</h2>
 <div class="btns" id="balBtns"></div><div id="balChart"></div><div class="legend" id="balLegend"></div>
-<p class="note">Assets are dominated by long-term investments (92.1% in 2024); equity finances 48.8% of the balance while current liabilities grew to 18.4%.</p></section>
+<div class="insight"><span class="itag">Structure</span><div><p>Long-term assets dominate; equity funds under half the balance while short-term debt grows.</p><div class="chips"><span>Long-term assets 92.1% (2024)</span><span>Equity 48.8%</span><span>Current liabilities 18.4%</span></div></div></div></section>
 
 <section class="glass" id="measures"><h2>Proposed measures &amp; modelled effect</h2>
-<table><tr><th>Measure</th><th>Volume</th><th>Expected effect</th></tr>
-<tr data-measure="0"><td><strong>1. Receivables factoring</strong> (via NBU, 90% advance, 6.3% commission)</td><td>1,604 bln UZS</td><td>Net inflow 1,502.9 bln UZS; lower current liabilities, fewer cash gaps</td></tr>
-<tr data-measure="1"><td><strong>2. Loan prolongation</strong> (1–2 yr loans moved to 3–5 yrs, 5.98% p.a.)</td><td>7,794 bln UZS</td><td>Keeps 7,794 bln UZS in turnover; annual interest ≈466 bln UZS</td></tr>
-<tr data-measure="2"><td><strong>3. Recapitalisation</strong> (additional state contribution)</td><td>2,000 bln UZS</td><td>Equity 66,677 → 68,677; autonomy ≈0.50; leverage 1.05 → ≈1.02</td></tr></table>
+<div class="measuregrid">
+<article class="tile measure" data-measure="0"><span class="num">1</span><h3>Receivables factoring</h3><div class="vol">1,604 <small>bln UZS</small></div><p>Via NBU: 90% advance, 6.3% commission.</p><div class="chips"><span>Net inflow 1,502.9</span><span>Fewer cash gaps</span></div></article>
+<article class="tile measure" data-measure="1"><span class="num">2</span><h3>Loan prolongation</h3><div class="vol">7,794 <small>bln UZS</small></div><p>Loans due in 1–2 years moved to 3–5 years at 5.98% p.a.</p><div class="chips"><span>Keeps cash in turnover</span><span>Interest ≈466 / yr</span></div></article>
+<article class="tile measure" data-measure="2"><span class="num">3</span><h3>Recapitalisation</h3><div class="vol">2,000 <small>bln UZS</small></div><p>Additional state contribution to equity.</p><div class="chips"><span>Equity 66,677 → 68,677</span><span>Autonomy ≈0.50</span></div></article>
+</div>
 <div style="height:16px"></div><div id="effChart"></div><div class="legend"><span><i style="background:#b9c9dc"></i>Before</span><span><i style="background:#1b2a4a"></i>After measures</span></div>
-<p class="note">Combined effect: absolute liquidity 0.09 → 0.23, quick liquidity 0.26 → 0.39, current liquidity 0.42 → 0.66, autonomy 0.49 → 0.50, financial leverage 1.05 → 1.02.</p></section>
+<div class="insight"><span class="itag">Combined effect</span><div><p>Liquidity improves across the board and autonomy reaches the norm — but stability type S(0;0;1) remains.</p><div class="chips"><span>Absolute 0.09 → 0.23</span><span>Quick 0.26 → 0.39</span><span>Current 0.42 → 0.66</span><span>Autonomy 0.49 → 0.50</span><span>Leverage 1.05 → 1.02</span></div></div></div></section>
 
-<section class="glass" id="findings"><h2>Main findings</h2><ol class="find">
-<li>Four industry factors drive the results: regulated gas tariffs alongside market-priced refined products; a currency mismatch (mostly foreign-currency debt vs mainly som revenue, 93.1% domestic in 2024); high capital intensity; and 99.9% state ownership, which both supports and constrains the company.</li>
-<li>Revenue grew 20,716 → 28,321 bln UZS (+36.7%), led by refined oil &amp; gas products (share 46.4% → 53.5%); gas transportation collapsed 329 → 85 bln UZS.</li>
-<li>Non-current assets grew 101,125 → 125,860 bln UZS, mainly investments in joint ventures and associates (21,148 → 46,657), while cash fell 2,217 → 1,283 bln UZS.</li>
-<li>Debt shifted to the short term: loans due within one year rose from 16.2% to 32.8% of loans, loans over five years fell from 46.8% to 3.5%; current liabilities grew +57.2%.</li>
-<li>Own working capital stayed deeply negative (−43,934 → −59,183 bln UZS) because non-current assets grew faster than equity; stability type was mainly S(0;0;1), unstable, with a temporary S(0;1;1) in 2023.</li>
-<li>Liquidity weakened by 2024 (current 0.42, quick 0.26, absolute 0.09); no absolute-liquidity condition held in any year. Receivables quality also limits cash: 725 bln UZS was overdue over 90 days in 2024.</li>
-<li>Altman Z was 0.85, 0.73, 0.60 and 0.73 — always in the crisis zone below 1.23, dragged down by negative net working capital (K₁) and weak asset profitability (K₂, K₃).</li>
-<li>Factoring, loan prolongation and recapitalisation improve liquidity (current ratio 0.42 → 0.66) and autonomy (0.488 → 0.503), but S(0;0;1) remains: the measures reduce tension rather than fully restore stability.</li>
-</ol></section>
+<section class="glass" id="findings"><h2>Main findings</h2><div class="findgrid"><article class="tile"><span class="num">1</span><h3>Four industry drivers</h3><p>Regulated gas tariffs vs market-priced refined products; currency mismatch (foreign-currency debt, som revenue, 93.1% domestic in 2024); high capital intensity; 99.9% state ownership — support and constraint at once.</p><div class="chips"><span>Tariffs</span><span>FX mismatch</span><span>Capital intensity</span><span>State 99.9%</span></div></article><article class="tile"><span class="num">2</span><h3>Revenue grew, mix shifted</h3><p>Growth was led by refined oil &amp; gas products, whose share rose from 46.4% to 53.5%; gas transportation collapsed.</p><div class="chips"><span>20,716 → 28,321</span><span>Refined share 53.5%</span><span>Gas transport 329 → 85</span></div></article><article class="tile"><span class="num">3</span><h3>Assets locked in projects</h3><p>Non-current assets grew mainly via JV/associate investments, while cash almost halved.</p><div class="chips"><span>Non-current 101,125 → 125,860</span><span>JV investments 21,148 → 46,657</span><span>Cash 2,217 → 1,283</span></div></article><article class="tile"><span class="num">4</span><h3>Debt went short-term</h3><p>Loans due within a year doubled their share; long loans nearly vanished; current liabilities jumped.</p><div class="chips"><span>&lt;1 yr: 16.2% → 32.8%</span><span>&gt;5 yrs: 46.8% → 3.5%</span><span>Current liab. +57.2%</span></div></article><article class="tile"><span class="num">5</span><h3>Own working capital deeply negative</h3><p>Non-current assets grew faster than equity; stability type mainly S(0;0;1) — unstable, with a temporary S(0;1;1) in 2023.</p><div class="chips"><span>−43,934 → −59,183</span><span>S(0;0;1) unstable</span></div></article><article class="tile"><span class="num">6</span><h3>Liquidity weakened</h3><p>By 2024 all ratios were far below norms; no absolute-liquidity condition held in any year. Overdue receivables also trap cash.</p><div class="chips"><span>Current 0.42</span><span>Quick 0.26</span><span>Absolute 0.09</span><span>Overdue &gt;90d: 725</span></div></article><article class="tile"><span class="num">7</span><h3>Altman Z: crisis zone throughout</h3><p>Negative net working capital (K₁) and weak asset profitability (K₂, K₃) kept Z below 1.23 every year.</p><div class="chips"><span>0.85 · 0.73 · 0.60 · 0.73</span><span>Critical 1.23</span></div></article><article class="tile"><span class="num">8</span><h3>Measures help, not cure</h3><p>Factoring, prolongation and recapitalisation lift liquidity and autonomy — but S(0;0;1) remains: tension falls, stability is not fully restored.</p><div class="chips"><span>Current 0.42 → 0.66</span><span>Autonomy 0.488 → 0.503</span></div></article></div></section>
 
 <section class="glass" id="methodology"><h2>Methodology</h2>
 <div class="tilegrid methodgrid">
@@ -228,7 +257,7 @@ const bb=document.getElementById('balBtns');Object.keys(bal).forEach(m=>{const b
  txt(s,x+43,314,n,'middle',12.5)});el('line',{x1:40,y1:290,x2:730,y2:290,stroke:'#b9c9dc'},s);c.appendChild(s)})();
 </script><script>
 /* Super-interactive layer: year selector, animated KPIs, click-for-why modal, legend toggles */
-let selYear=3; const revHidden=new Set(), balHidden=new Set();
+let selYear=4; /* 0-3 = single year, 4 = whole period 2021-2024 */ const revHidden=new Set(), balHidden=new Set();
 const fmt=(v,d=0)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const signed=(v,d=0)=>(v>0?'+':'')+fmt(v,d);
 const zVals=[0.85,0.73,0.60,0.73];
@@ -267,9 +296,25 @@ const kpiDefs=[
 function animateNum(elm,to,d,suffix=''){const from=parseFloat(elm.dataset.v||0);const t0=performance.now(),dur=750;
  function step(t){const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);elm.textContent=fmt(from+(to-from)*e,d)+suffix;if(k<1)requestAnimationFrame(step);else elm.dataset.v=to}
  requestAnimationFrame(step)}
-function renderKpis(){document.getElementById('kpiTitle').textContent='Key figures · '+years[selYear]+' — click a number to see why';
+
+const periodWhy={
+ rev:'Over the whole period revenue grew +36.7% (CAGR ≈+11.0%/yr), but almost all of it came from market-priced refined products (+57.5%, share 46.4% → 53.5%). Regulated gas (+17.9%) and collapsing gas transportation (−74.2%) show the structural limit: 93.1% domestic sales and tariff regulation cap pricing power.',
+ cur:'Liquidity deteriorated over the period despite a one-off 2023 spike to 1.05: current assets ended at 10,686 bln UZS (7.8% of balance) against current liabilities of 25,158 (18.4%). The cause is maturity mismatch — long-term projects financed with short-term loans that doubled to 13,485 bln UZS.',
+ aut:'Equity grew +16.6% (57,191 → 66,677 bln UZS) thanks to retained earnings and the 976 bln UZS state contribution in August 2024, but liabilities grew faster, so autonomy slipped below the 0.50 norm and stayed there after 2022. FX mismatch (net USD exposure −54,805 bln UZS) added pressure.',
+ z:'Z stayed in the crisis zone in all four years (0.85 → 0.73, trough 0.60 in 2023). Structurally, negative net working capital (K₁) and weak asset profitability (K₂, K₃) outweigh revenue turnover (K₅): growth alone did not restore stability.',
+ lta:'The balance became even more illiquid: non-current assets rose 101,125 → 125,860 bln UZS, driven by JV/associate investments more than doubling (21,148 → 46,657). Capital was locked into long-term projects while cash halved — the root of the liquidity problem.',
+ cl:'Funding shifted decisively short-term: current liabilities +57.2% nominally, loans due within one year 16.2% → 32.8% of loans, loans over five years 46.8% → 3.5%. Sub-investment ratings (Fitch BB−, S&P B+) made refinancing expensive, so the maturity profile itself became the risk.'};
+function periodChange(vals,d,suffix=''){const dv=vals[3]-vals[0],pct=vals[0]?dv/Math.abs(vals[0])*100:0;
+ const cagr=(vals[0]>0&&vals[3]>0)?(Math.pow(vals[3]/vals[0],1/3)-1)*100:null;
+ return{dv,pct,cagr,text:`${dv>=0?'▲':'▼'} ${signed(dv,d)}${suffix} (${signed(pct,1)}%) over 2021–2024`+(cagr!==null?` · CAGR ${signed(cagr,1)}%/yr`:` · avg ${signed(dv/3,d)}${suffix}/yr`)}}
+function renderKpis(){const period=selYear===4;
+ document.getElementById('kpiTitle').textContent=period?'Key figures · Whole period 2021–2024 — click a number to see why':'Key figures · '+years[selYear]+' — click a number to see why';
  const g=document.getElementById('kpiGrid');g.innerHTML='';
- kpiDefs.forEach(def=>{const v=def.vals[selYear];const card=document.createElement('div');card.className='kpi';
+ kpiDefs.forEach(def=>{const card=document.createElement('div');card.className='kpi';
+  if(period){const pc=periodChange(def.vals,def.d,def.suffix||'');
+   card.innerHTML=`<b class="period">${fmt(def.vals[0],def.d)}${def.suffix||''} → ${fmt(def.vals[3],def.d)}${def.suffix||''}</b><span>${def.label}</span><span><span class="delta ${pc.dv>=0?'up':'down'}">${signed(pc.dv,def.d)}${def.suffix||''} (${signed(pc.pct,1)}%)</span> total change</span><span class="cagr">${pc.cagr!==null?'CAGR '+signed(pc.cagr,1)+'% / yr':'Avg '+signed(pc.dv/3,def.d)+(def.suffix||'')+' / yr'}</span>`;
+   card.onclick=()=>openKpi(def,4);g.appendChild(card);return}
+  const v=def.vals[selYear];
   let delta='Base year of the analysis';
   if(selYear>0){const dv=v-def.vals[selYear-1];const pct=def.vals[selYear-1]?dv/Math.abs(def.vals[selYear-1])*100:0;
    delta=`<span class="delta ${dv>=0?'up':'down'}">${signed(dv,def.d)}${def.suffix||''} (${signed(pct,1)}%)</span> vs ${years[selYear-1]}`}
@@ -284,14 +329,20 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 function openDetail(o){let change='';
  if(o.change!==undefined&&o.change!==null){const up=o.change>=0;change=`<div class="mchange ${up?'up':'down'}">${o.changeText||''}</div>`}
  const chips=(o.chips||[]).map(c=>`<span>${c}</span>`).join('');
- const yrs=o.onYear?`<div class="myears">${years.map((y,i)=>`<button data-y="${i}" class="${i===o.yearIdx?'on':''}">${y}</button>`).join('')}</div>`:'';
+ const yrs=o.onYear?`<div class="myears">${years.map((y,i)=>`<button data-y="${i}" class="${i===o.yearIdx?'on':''}">${y}</button>`).join('')}<button data-y="4" class="periodbtn ${o.yearIdx===4?'on':''}">Whole period</button></div>`:'';
  mBody.innerHTML=`<div class="mtag">${o.tag||'Why it happened'}</div><h3>${o.title}</h3><div class="mvalue">${o.value}</div>${change}<div class="mwhy"><strong>Why:</strong> ${o.why}</div>${chips?`<div class="mchips">${chips}</div>`:''}${yrs}`;
  mBack.classList.add('open');
  if(o.onYear)mBody.querySelectorAll('.myears button').forEach(b=>b.onclick=()=>o.onYear(+b.dataset.y))}
 function changeText(vals,i,d,suffix=''){if(i===0)return{change:0,text:'Base year of the analysis'};
  const dv=vals[i]-vals[i-1],pct=vals[i-1]?dv/Math.abs(vals[i-1])*100:0;
  return{change:dv,text:`${dv>=0?'▲':'▼'} ${signed(dv,d)}${suffix} (${signed(pct,1)}%) vs ${years[i-1]}`}}
-function openKpi(def,i){setYear(i,false);const c=changeText(def.vals,i,def.d,def.suffix||'');
+function openKpi(def,i){setYear(i,false);
+ if(i===4){const pc=periodChange(def.vals,def.d,def.suffix||'');
+  openDetail({tag:'Key figure · Whole period 2021–2024',title:def.label,
+   value:fmt(def.vals[0],def.d)+(def.suffix||'')+' → '+fmt(def.vals[3],def.d)+(def.suffix||''),
+   change:pc.dv,changeText:pc.text,why:periodWhy[def.id]||def.why[3],
+   chips:years.map((y,j)=>`${y}: ${fmt(def.vals[j],def.d)}${def.suffix||''}`),yearIdx:4,onYear:j=>openKpi(def,j)});return}
+ const c=changeText(def.vals,i,def.d,def.suffix||'');
  openDetail({tag:'Key figure · '+years[i],title:def.label,value:fmt(def.vals[i],def.d)+(def.suffix||''),change:c.change,changeText:c.text,why:def.why[i],
  chips:[`2021: ${fmt(def.vals[0],def.d)}${def.suffix||''}`,`2024: ${fmt(def.vals[3],def.d)}${def.suffix||''}`],yearIdx:i,onYear:j=>openKpi(def,j)})}
 /* Liquid-glass sliding pills (year + section nav) */
@@ -300,6 +351,8 @@ function movePill(track,btn){if(!track||!btn)return;const pill=track.querySelect
 const yb=document.getElementById('yearBar'),yt=document.getElementById('yearTrack');
 years.forEach((y,i)=>{const b=document.createElement('button');b.textContent=y;b.onclick=()=>setYear(i);
  b.addEventListener('mouseenter',()=>movePill(yt,b));yt.appendChild(b)});
+const periodBtn=document.createElement('button');periodBtn.textContent='Whole period 2021–2024';periodBtn.onclick=()=>setYear(4);
+periodBtn.addEventListener('mouseenter',()=>movePill(yt,periodBtn));yt.appendChild(periodBtn);
 yt.addEventListener('mouseleave',()=>movePill(yt,yt.querySelectorAll('button')[selYear]));
 const navTrack=document.getElementById('navTrack'),navBtns=[...navTrack.querySelectorAll('button')];
 let activeNav=navBtns[0];
@@ -316,6 +369,7 @@ navBtns.forEach(b=>{const s=document.getElementById(b.dataset.target);if(s)spy.o
 window.addEventListener('resize',()=>{movePill(yt,yt.querySelectorAll('button')[selYear]);movePill(navTrack,activeNav)});
 requestAnimationFrame(()=>{movePill(yt,yt.querySelectorAll('button')[selYear]);movePill(navTrack,activeNav)});
 setTimeout(()=>{movePill(yt,yt.querySelectorAll('button')[selYear]);movePill(navTrack,activeNav)},350);
+document.querySelectorAll('.citem').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'}));
 const hint=document.createElement('span');hint.className='hint';hint.textContent='Click any number or bar → why it happened';yb.appendChild(hint);
 function setYear(i,redraw=true){selYear=i;const bs=[...yt.querySelectorAll('button')];bs.forEach((b,j)=>b.classList.toggle('on',j===i));movePill(yt,bs[i]);renderKpis();
  if(redraw){drawRev();drawLiq();drawZ();drawBal()}}
@@ -324,9 +378,9 @@ drawRev=function(){const c=document.getElementById('revChart');c.innerHTML='';co
  years.forEach((y,i)=>{const x=110+i*165,w=92;let acc=0;
   segs.forEach(([name,col,vals],si)=>{if(revHidden.has(si))return;
    const v=revMode==='value'?vals[i]:vals[i]/totals[i]*30000;const h=v/max*300;
-   const r=el('rect',{x,y:330-acc-h,width:w,height:Math.max(h,0),fill:col,class:'bar'+(i===selYear?' sel':' dim'),rx:3},s);
+   const r=el('rect',{x,y:330-acc-h,width:w,height:Math.max(h,0),fill:col,class:'bar'+((selYear===4||i===selYear)?' sel':' dim'),rx:3},s);
    bindTip(r,`${name}, ${y}: ${fmt(vals[i])} bln UZS (${(vals[i]/totals[i]*100).toFixed(1)}%) — click for why`);
-   r.addEventListener('click',()=>openSegment(si,i));acc+=h});
+   r.addEventListener('click',()=>openSegment(si,selYear===4?4:i));acc+=h});
   const lab=txt(s,x+w/2,356,y);lab.style.cursor='pointer';lab.addEventListener('click',()=>setYear(i));
   const visTotal=segs.reduce((a,sg,si)=>a+(revHidden.has(si)?0:sg[2][i]),0);
   txt(s,x+w/2,330-acc-10,revMode==='value'?fmt(visTotal):(visTotal/totals[i]*100).toFixed(0)+'%','middle',13,'#16283f',750)});
@@ -343,16 +397,22 @@ const segWhy={
  'Tolling oil processing':'Small but growing, 93 → 164 bln UZS (+76.3%); strategically minor for total revenue.',
  'Gas transportation':'Collapsed 329 → 85 bln UZS (−74.2%), removing a former income line and increasing dependence on refined-product and gas sales. The thesis records the fall without attributing a single operational cause.',
  'Other products':'Small and unstable (301 → 263 bln UZS, −12.6%, with a 2022 peak of 511); not a strategic driver.'};
-function openSegment(si,i){setYear(i,false);const[name,,vals]=segs[si];const c=changeText(vals,i,0);
+function openSegment(si,i){const[name,,vals]=segs[si];
+ if(i===4){setYear(4,false);const pc=periodChange(vals,0);
+  openDetail({tag:'Revenue segment · Whole period 2021–2024',title:name,value:fmt(vals[0])+' → '+fmt(vals[3])+' bln UZS',
+   change:pc.dv,changeText:pc.text,why:segWhy[name],
+   chips:[`Share 2021: ${(vals[0]/totals[0]*100).toFixed(1)}%`,`Share 2024: ${(vals[3]/totals[3]*100).toFixed(1)}%`,...years.map((y,j)=>`${y}: ${fmt(vals[j])}`)],
+   yearIdx:4,onYear:j=>openSegment(si,j)});drawRev();return}
+ setYear(i,false);const c=changeText(vals,i,0);
  openDetail({tag:'Revenue segment · '+years[i],title:name,value:fmt(vals[i])+' bln UZS',change:c.change,changeText:c.text,
  why:segWhy[name],chips:[`Share of revenue: ${(vals[i]/totals[i]*100).toFixed(1)}%`,`Total revenue ${years[i]}: ${fmt(totals[i])} bln UZS`],
  yearIdx:i,onYear:j=>openSegment(si,j)});drawRev()}
 drawLiq=function(){const c=document.getElementById('liqChart');c.innerHTML='';const[name,vals,norm,nl]=liq[liqIdx];const s=svg(520,320),max=1.2;
  const ny=280-norm/max*240;el('line',{x1:50,y1:ny,x2:500,y2:ny,stroke:'#c0392b','stroke-dasharray':'6 5','stroke-width':2},s);txt(s,500,ny-8,nl,'end',12.5,'#c0392b',700);
  vals.forEach((v,i)=>{const x=95+i*115,h=v/max*240;
-  const r=el('rect',{x,y:280-h,width:62,height:h,fill:v>=norm?'#5b9e6f':'#3d6390',class:'bar'+(i===selYear?' sel':' dim'),rx:6},s);
+  const r=el('rect',{x,y:280-h,width:62,height:h,fill:v>=norm?'#5b9e6f':'#3d6390',class:'bar'+((selYear===4||i===selYear)?' sel':' dim'),rx:6},s);
   bindTip(r,`${name}, ${years[i]}: ${v.toFixed(2)} (${nl}) — click for why`);
-  r.addEventListener('click',()=>openLiq(liqIdx,i));
+  r.addEventListener('click',()=>openLiq(liqIdx,selYear===4?4:i));
   txt(s,x+31,272-h,v.toFixed(2),'middle',14,'#16283f',750);txt(s,x+31,304,years[i])});
  el('line',{x1:50,y1:280,x2:500,y2:280,stroke:'#b9c9dc'},s);c.appendChild(s)};
 const liqWhy=[
@@ -360,7 +420,13 @@ const liqWhy=[
  'Short-term loans and P2 rose (P2 9,313 → 9,980 bln UZS) while cash cover did not keep pace; current and quick ratios weakened or stagnated below norms.',
  'Ratios improved only temporarily: A2 jumped to 13,237 bln UZS on loans to related parties (7,558) and A3 to 18,048 on an indemnification asset (9,143) and held-for-sale assets (4,887), yet P2 was still higher at 19,515 and absolute liquidity fell to 0.07 as cash dropped to 960.',
  'The 2023 support reversed: A2 fell to 4,276 and A3 to 4,321 bln UZS, cash was only 1,283, while P2 reached 17,453 on short-term loans of 13,485 — payment gaps widened to A1−P1 −5,491 and A2−P2 −13,177 bln UZS.'];
-function openLiq(li,i){setYear(i,false);const[name,vals,norm,nl]=liq[li];const c=changeText(vals,i,2);
+function openLiq(li,i){const[name,vals,norm,nl]=liq[li];
+ if(i===4){setYear(4,false);const pc=periodChange(vals,2);
+  openDetail({tag:'Liquidity · Whole period 2021–2024',title:name,value:vals[0].toFixed(2)+' → '+vals[3].toFixed(2),
+   change:pc.dv,changeText:pc.text,
+   why:'Across 2021–2024 the ratio never sustainably reached its norm ('+nl+'); the 2023 improvement was temporary (related-party loans, indemnification asset, held-for-sale assets) and reversed in 2024 as short-term loans doubled to 13,485 bln UZS while cash fell to 1,283.',
+   chips:[nl,...years.map((y,j)=>`${y}: ${vals[j].toFixed(2)}`)],yearIdx:4,onYear:j=>openLiq(li,j)});drawLiq();return}
+ setYear(i,false);const c=changeText(vals,i,2);
  openDetail({tag:'Liquidity · '+years[i],title:name,value:vals[i].toFixed(2),change:c.change,changeText:c.text,
  why:liqWhy[i]+(vals[i]>=norm?' This year reaches the lower norm bound.':' It stays below the norm, so short-term obligations are not fully covered by liquid assets.'),
  chips:[nl,`Gap to norm: ${(vals[i]-norm>=0?'+':'')+(vals[i]-norm).toFixed(2)}`],yearIdx:i,onYear:j=>openLiq(li,j)});drawLiq()}
@@ -368,17 +434,17 @@ function drawZ(){const c=document.getElementById('zChart');c.innerHTML='';const 
  const Y=v=>280-v/max*240;el('rect',{x:50,y:Y(1.23),width:450,height:280-Y(1.23),fill:'rgba(192,57,43,.08)'},s);
  el('line',{x1:50,y1:Y(1.23),x2:500,y2:Y(1.23),stroke:'#c0392b','stroke-dasharray':'6 5','stroke-width':2},s);txt(s,500,Y(1.23)-8,'critical 1.23','end',12.5,'#c0392b',700);
  el('polyline',{points:zVals.map((v,i)=>`${105+i*120},${Y(v)}`).join(' '),fill:'none',stroke:'#c0392b','stroke-width':3,'stroke-linejoin':'round'},s);
- zVals.forEach((v,i)=>{const p=el('circle',{cx:105+i*120,cy:Y(v),r:i===selYear?10:7,fill:'#c0392b',stroke:'#fff','stroke-width':2.5,class:'pt'+(i===selYear?'':' dim')},s);
+ zVals.forEach((v,i)=>{const p=el('circle',{cx:105+i*120,cy:Y(v),r:(selYear===4||i===selYear)?10:7,fill:'#c0392b',stroke:'#fff','stroke-width':2.5,class:'pt'+((selYear===4||i===selYear)?'':' dim')},s);
   bindTip(p,`Altman Z, ${years[i]}: ${v.toFixed(2)} — click for why`);
-  p.addEventListener('click',()=>openKpi(kpiDefs[3],i));
+  p.addEventListener('click',()=>openKpi(kpiDefs[3],selYear===4?4:i));
   txt(s,105+i*120,Y(v)+30,v.toFixed(2),'middle',14,'#16283f',750);txt(s,105+i*120,304,years[i])});
  el('line',{x1:50,y1:280,x2:500,y2:280,stroke:'#b9c9dc'},s);c.appendChild(s)}
 drawBal=function(){const c=document.getElementById('balChart');c.innerHTML='';const s=svg(760,360);
  years.forEach((y,i)=>{const x=110+i*165,w=92;let acc=0;
   bal[balMode].forEach(([name,col,vals],bi)=>{if(balHidden.has(balMode+bi))return;
-   const h=vals[i]/100*290;const r=el('rect',{x,y:320-acc-h,width:w,height:h,fill:col,class:'bar'+(i===selYear?' sel':' dim'),rx:3},s);
+   const h=vals[i]/100*290;const r=el('rect',{x,y:320-acc-h,width:w,height:h,fill:col,class:'bar'+((selYear===4||i===selYear)?' sel':' dim'),rx:3},s);
    bindTip(r,`${name}, ${y}: ${vals[i].toFixed(1)}% of balance — click for why`);
-   r.addEventListener('click',()=>openBal(bi,i));
+   r.addEventListener('click',()=>openBal(bi,selYear===4?4:i));
    if(vals[i]>6)txt(s,x+w/2,320-acc-h/2+5,vals[i].toFixed(1)+'%','middle',13,'#fff',750);acc+=h});
   txt(s,x+w/2,346,y)});
  el('line',{x1:70,y1:320,x2:730,y2:320,stroke:'#b9c9dc'},s);c.appendChild(s);
@@ -393,7 +459,12 @@ const balWhy={
  'Equity':'Equity grew 57,191 → 66,677 bln UZS (+16.6%), mainly retained earnings (charter capital was almost flat) plus a 976 bln UZS state contribution in August 2024; liabilities grew faster, so the share fell 50.9% → 48.8%.',
  'Long-term liabilities':'Nominal growth 39,084 → 44,836 bln UZS (+14.7%) but share fell 34.8% → 32.8% as debt shifted short-term; loans over five years collapsed from 46.8% to 3.5% of loans.',
  'Current liabilities':'Fastest-growing funding: 16,004 → 25,158 bln UZS (+57.2%). Short-term loans doubled to 13,485 and trade payables reached 7,705, financing long-term assets with short-term money — the core maturity mismatch.'};
-function openBal(bi,i){setYear(i,false);const[name,,vals]=bal[balMode][bi];const c=changeText(vals,i,1,'%');
+function openBal(bi,i){const[name,,vals]=bal[balMode][bi];
+ if(i===4){setYear(4,false);const pc=periodChange(vals,1,'%');
+  openDetail({tag:balMode+' structure · Whole period 2021–2024',title:name,value:vals[0].toFixed(1)+'% → '+vals[3].toFixed(1)+'% of balance',
+   change:pc.dv,changeText:pc.text,why:balWhy[name],
+   chips:years.map((y,j)=>`${y}: ${vals[j].toFixed(1)}%`),yearIdx:4,onYear:j=>openBal(bi,j)});drawBal();return}
+ setYear(i,false);const c=changeText(vals,i,1,'%');
  openDetail({tag:balMode+' structure · '+years[i],title:name,value:vals[i].toFixed(1)+'% of balance',change:c.change,changeText:c.text,
  why:balWhy[name],chips:[`2021: ${vals[0].toFixed(1)}%`,`2024: ${vals[3].toFixed(1)}%`],yearIdx:i,onYear:j=>openBal(bi,j)});drawBal()}
 /* Measures + effect clicks */
@@ -401,7 +472,7 @@ const measures=[
  {t:'Receivables factoring',v:'1,604 bln UZS',why:'Targets receivables quality, a key liquidity constraint: of 5,356 bln UZS trade receivables in 2024, 725 was overdue over 90 days with 100% expected credit losses, so only the liquid part is factored (146 + 216 overdue up to 60 days + 30% of non-overdue 4,141). Via NBU at a 90% advance and 6.3% commission, net cash inflow is 1,502.9 bln UZS; receivables turnover rises 6.37 → 9.10× and collection period falls 56.5 → 39.6 days.',chips:['90% advance','6.3% commission','Net inflow 1,502.9 bln UZS','Collection 56.5 → 39.6 days']},
  {t:'Loan prolongation',v:'7,794 bln UZS',why:'Prevents a maturity cliff: loans due in 1–2 years (7,794 bln UZS) would automatically become current in 2025–2026. Extending them to 3–5 years does not cut total debt, but keeps the cash in turnover; at the 5.98% capitalisation rate annual interest is about 466 bln UZS — the price of avoiding principal repayment pressure.',chips:['1–2 yrs → 3–5 yrs','Rate 5.98% p.a.','Interest ≈466 bln UZS/yr']},
  {t:'Recapitalisation',v:'2,000 bln UZS',why:'Fixes the equity shortfall directly: autonomy was 0.488 vs the 0.50 norm, requiring +1,658.5 bln UZS of equity. A further 2,000 state contribution follows the August 2024 precedent (976 bln UZS, state owns 99.9%, Decree PP-4664), via cash or debt conversion, lifting equity to 68,677 and autonomy to 0.503 without new borrowing.',chips:['Equity 66,677 → 68,677','Autonomy 0.488 → 0.503','Precedent: 976 in Aug 2024']}];
-document.querySelectorAll('tr[data-measure]').forEach(tr=>{tr.title='Click for why';
+document.querySelectorAll('[data-measure]').forEach(tr=>{tr.title='Click for why';
  tr.addEventListener('click',()=>{const m=measures[+tr.dataset.measure];
   openDetail({tag:'Proposed measure',title:m.t,value:m.v,why:m.why,chips:m.chips})})});
 (function(){const c=document.getElementById('effChart');c.innerHTML='';
@@ -418,6 +489,6 @@ document.querySelectorAll('tr[data-measure]').forEach(tr=>{tr.title='Click for w
    txt(s,x+j*46+20,282-h,v.toFixed(2),'middle',12.5,'#16283f',750)});
   txt(s,x+43,314,n,'middle',12.5)});
  el('line',{x1:40,y1:290,x2:730,y2:290,stroke:'#b9c9dc'},s);c.appendChild(s)})();
-setYear(3);
+setYear(4);
 
 </script></body></html>

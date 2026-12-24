@@ -73,16 +73,51 @@ table tr[data-measure]{cursor:pointer;transition:background .25s}table tr[data-m
 #modal .myears button:hover{background:#fff;transform:translateY(-2px)}
 #modal .myears button.on{background:#1b2a4a;color:#fff}
 @media(max-width:640px){#modal{padding:24px}.yearbar .hint{display:none}}
+
+/* === Tiles + liquid-glass sliding-pill navigation === */
+section[id],header[id]{scroll-margin-top:158px}
+.topnav{position:sticky;top:10px;z-index:46;margin-bottom:14px;padding:8px;border-radius:999px;background:linear-gradient(155deg,rgba(255,255,255,.62),rgba(255,255,255,.28));backdrop-filter:blur(26px) saturate(1.7);-webkit-backdrop-filter:blur(26px) saturate(1.7);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 rgba(255,255,255,.35),0 18px 42px rgba(22,40,63,.15);overflow-x:auto;scrollbar-width:none}
+.topnav::-webkit-scrollbar{display:none}
+.pilltrack{position:relative;display:inline-flex;align-items:center;gap:2px;padding:2px}
+.glasspill{position:absolute;top:2px;bottom:2px;left:0;width:0;border-radius:999px;background:linear-gradient(150deg,rgba(52,82,125,.92),rgba(22,40,63,.94));backdrop-filter:blur(14px) saturate(1.5);border:1px solid rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -8px 16px rgba(255,255,255,.12),0 12px 26px rgba(22,40,63,.32);transition:transform .55s cubic-bezier(.22,1.25,.32,1),width .55s cubic-bezier(.22,1.25,.32,1);pointer-events:none}
+.topnav .pilltrack{min-width:100%;justify-content:space-between}
+.topnav button{position:relative;z-index:1;border:0;background:transparent;font:inherit;font-size:13.5px;font-weight:750;color:#33475f;padding:9px 14px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:color .3s}
+.topnav button:hover{color:#fff}.topnav button.on{color:#fff}
+.yearbar{top:76px}
+.yearbar .pilltrack{background:rgba(255,255,255,.32);border:1px solid rgba(255,255,255,.75);border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.yearbar button{position:relative;z-index:1;border:0;background:transparent;backdrop-filter:none}
+.yearbar button:hover{transform:none;background:transparent;color:#fff}
+.yearbar button.on{background:transparent;box-shadow:none;transform:none;color:#fff}
+.tilegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{position:relative;border-radius:18px;padding:20px;background:linear-gradient(155deg,rgba(255,255,255,.82),rgba(255,255,255,.36));backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);border:1px solid rgba(255,255,255,.92);box-shadow:inset 0 1px 0 #fff,0 14px 30px rgba(22,40,63,.09);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s;overflow:hidden}
+.tile::before{content:"";position:absolute;inset:0;background:radial-gradient(220px 130px at 12% 0%,rgba(91,127,166,.20),transparent 70%);pointer-events:none}
+.tile:hover{transform:translateY(-4px);box-shadow:inset 0 1px 0 #fff,0 22px 42px rgba(22,40,63,.15)}
+.tile.wide{grid-column:span 2}.tile.full{grid-column:1/-1}
+.tile h3{position:relative;margin:0 0 8px;font-size:16.5px;letter-spacing:-.01em}
+.tile p{position:relative;margin:0;color:#52677e;font-size:14.5px;line-height:1.58}
+.tile .num{position:relative;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:12px;margin-bottom:12px;background:linear-gradient(150deg,#34527d,#16283f);color:#fff;font-weight:850;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 10px 20px rgba(22,40,63,.28)}
+.tile .tag{position:relative;display:inline-block;font-size:11px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:#3d6390;margin-bottom:9px}
+.chips{position:relative;display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chips span{background:rgba(255,255,255,.68);border:1px solid rgba(91,127,166,.28);border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:700;color:#243a5e;box-shadow:inset 0 1px 0 #fff}
+.chips span.bad{background:rgba(192,57,43,.10);border-color:rgba(192,57,43,.35);color:#922b21}
+.chips span.mid{background:rgba(212,160,32,.13);border-color:rgba(212,160,32,.4);color:#7d6608}
+.chips span.good{background:rgba(30,132,73,.10);border-color:rgba(30,132,73,.35);color:#145a32}
+.methodgrid{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.tilegrid{grid-template-columns:repeat(2,1fr)}.methodgrid{grid-template-columns:1fr}.tile.wide{grid-column:span 2}}
+@media(max-width:560px){.tilegrid{grid-template-columns:1fr}.tile.wide{grid-column:span 1}section[id],header[id]{scroll-margin-top:142px}.yearbar{top:70px}}
 </style></head><body><div class="wrap">
 <a class="back" href="../index.html#research">← Back to homepage</a>
-<header class="glass">
+<nav class="topnav" id="topNav" aria-label="Thesis sections"><div class="pilltrack" id="navTrack"><span class="glasspill"></span>
+<button data-target="overview" class="on">Overview</button><button data-target="revenue">Revenue</button><button data-target="liquidity">Liquidity</button><button data-target="altman">Altman Z</button><button data-target="balance">Balance</button><button data-target="measures">Measures</button><button data-target="findings">Findings</button><button data-target="methodology">Methodology</button>
+</div></nav>
+<header class="glass" id="overview">
 <h2>Bachelor's Thesis · Interactive Presentation</h2>
 <h1>Analysis and Assessment of the Financial Stability of an Oil and Gas Enterprise</h1>
 <p class="sub">Click any number, bar or chart point to see <strong>why it happened</strong>. Case study of <strong>Uzbekneftegaz JSC</strong>, 2021–2024: revenue structure, balance-sheet structure, liquidity groups, financial-stability ratios and the Altman Z-score model — with three proposed measures and their modelled effect. Hover over any chart to see exact values; use the buttons to switch indicators.</p>
 <div class="meta"><span>Amir Anvarov</span><span>Group UEE-22-07</span><span>Branch of the University of Oil and Gas (NRU) named after I.M. Gubkin, Tashkent</span><span>Supervisor: Assoc. Prof. Olga E. Otto</span><span>Tashkent, 2026</span></div>
 </header>
 
-<div class="yearbar" id="yearBar"><strong>Year</strong></div>
+<div class="yearbar" id="yearBar"><strong>Year</strong><span class="pilltrack" id="yearTrack"><span class="glasspill"></span></span></div>
 <section class="glass"><h2 id="kpiTitle">Key figures</h2><div class="kpis" id="kpiGrid">
 <div class="kpi"><b>112,279 → 136,671</b><span>Balance-sheet total, bln UZS (<span class="up">+21.7%</span>)</span></div>
 <div class="kpi"><b>20,716 → 28,321</b><span>Total revenue, bln UZS (<span class="up">+36.7%</span>)</span></div>
@@ -92,29 +127,34 @@ table tr[data-measure]{cursor:pointer;transition:background .25s}table tr[data-m
 <div class="kpi"><b>−43,934 → <span class="down">−59,183</span></b><span>Own working capital, bln UZS</span></div>
 </div></section>
 
-<section class="glass"><h2>Why it matters · Goal &amp; tasks</h2>
-<p class="note">Financial stability determines solvency, competitiveness and investment attractiveness. The study follows Presidential Decree No. PP-4664 of 04.04.2020 on priority measures to raise the financial stability of the oil and gas industry. <strong>Goal:</strong> practical recommendations to strengthen the financial stability of Uzbekneftegaz JSC. <strong>Tasks:</strong> (1) theory and indicator system; (2) comprehensive analysis of financial condition, 2021–2024; (3) key influencing factors; (4) practical recommendations based on the findings.</p></section>
+<section class="glass" id="why"><h2>Why it matters · Goal &amp; tasks</h2>
+<div class="tilegrid">
+<article class="tile wide"><span class="tag">Why it matters</span><h3>Solvency · competitiveness · investment attractiveness</h3><p>Financial stability determines whether the company can pay, compete and attract investment.</p><div class="chips"><span>Presidential Decree PP-4664</span><span>04.04.2020</span><span>Oil &amp; gas industry</span></div></article>
+<article class="tile wide"><span class="tag">Goal</span><h3>Strengthen Uzbekneftegaz JSC</h3><p>Develop practical recommendations to strengthen the financial stability of Uzbekneftegaz JSC.</p><div class="chips"><span>Case study</span><span>2021–2024</span></div></article>
+<article class="tile"><span class="num">1</span><h3>Theory &amp; indicators</h3><p>Define financial stability and build the indicator system.</p></article>
+<article class="tile"><span class="num">2</span><h3>Comprehensive analysis</h3><p>Analyse the financial condition in 2021–2024.</p><div class="chips"><span>2021</span><span>2022</span><span>2023</span><span>2024</span></div></article>
+<article class="tile"><span class="num">3</span><h3>Key factors</h3><p>Identify what drives financial stability.</p></article>
+<article class="tile"><span class="num">4</span><h3>Recommendations</h3><p>Turn the findings into practical measures.</p></article>
+</div></section>
 
-<section class="glass"><h2>Methodology</h2>
-<p class="note">The thesis combines three complementary approaches. <strong>Absolute indicators</strong> compare own working capital and long-/short-term funding sources with inventories, giving the three-component stability type S (Uzbekneftegaz is mainly S(0;0;1) — unstable). <strong>Relative indicators</strong> cover autonomy (norm &gt;0.50), financial leverage (&lt;0.70), manoeuvrability, liquidity ratios and the A1–A4 / P1–P4 balance-liquidity grouping. <strong>Integral assessment</strong> uses Altman’s five-factor model: K₁ net working capital/assets, K₂ net profit/assets, K₃ profit before tax/assets, K₄ equity/liabilities and K₅ revenue/assets; Z &lt; 1.23 is the crisis zone, 1.23–2.90 the grey zone and Z ≥ 2.90 the stable zone. Calculations use Uzbekneftegaz consolidated financial statements for 2021–2024.</p></section>
 
-<section class="glass"><h2>Revenue by segment, bln UZS</h2>
+<section class="glass" id="revenue"><h2>Revenue by segment, bln UZS</h2>
 <div class="btns" id="revBtns"></div><div id="revChart"></div><div class="legend" id="revLegend"></div>
 <p class="note">Refined oil &amp; gas products remain the largest segment; gas sales recovered in 2024 after a dip in 2022. Total revenue grew from 20,716 to 28,321 bln UZS.</p></section>
 
 <div class="grid2">
-<section class="glass"><h2>Liquidity ratios vs norm</h2>
+<section class="glass" id="liquidity"><h2>Liquidity ratios vs norm</h2>
 <div class="btns" id="liqBtns"></div><div id="liqChart"></div>
 <p class="note">All three ratios stay below normative levels throughout 2021–2024 and deteriorate by 2024 — the balance sheet does not meet absolute-liquidity conditions in any year.</p></section>
-<section class="glass"><h2>Altman Z-score (five-factor model)</h2><div id="zChart"></div>
+<section class="glass" id="altman"><h2>Altman Z-score (five-factor model)</h2><div id="zChart"></div>
 <p class="note">Z stays in the range 0.60–0.85, below the 1.23 critical level — the “crisis (unstable)” zone with a high probability of financial distress.</p></section>
 </div>
 
-<section class="glass"><h2>Balance-sheet structure, % of total</h2>
+<section class="glass" id="balance"><h2>Balance-sheet structure, % of total</h2>
 <div class="btns" id="balBtns"></div><div id="balChart"></div><div class="legend" id="balLegend"></div>
 <p class="note">Assets are dominated by long-term investments (92.1% in 2024); equity finances 48.8% of the balance while current liabilities grew to 18.4%.</p></section>
 
-<section class="glass"><h2>Proposed measures &amp; modelled effect</h2>
+<section class="glass" id="measures"><h2>Proposed measures &amp; modelled effect</h2>
 <table><tr><th>Measure</th><th>Volume</th><th>Expected effect</th></tr>
 <tr data-measure="0"><td><strong>1. Receivables factoring</strong> (via NBU, 90% advance, 6.3% commission)</td><td>1,604 bln UZS</td><td>Net inflow 1,502.9 bln UZS; lower current liabilities, fewer cash gaps</td></tr>
 <tr data-measure="1"><td><strong>2. Loan prolongation</strong> (1–2 yr loans moved to 3–5 yrs, 5.98% p.a.)</td><td>7,794 bln UZS</td><td>Keeps 7,794 bln UZS in turnover; annual interest ≈466 bln UZS</td></tr>
@@ -122,7 +162,7 @@ table tr[data-measure]{cursor:pointer;transition:background .25s}table tr[data-m
 <div style="height:16px"></div><div id="effChart"></div><div class="legend"><span><i style="background:#b9c9dc"></i>Before</span><span><i style="background:#1b2a4a"></i>After measures</span></div>
 <p class="note">Combined effect: absolute liquidity 0.09 → 0.23, quick liquidity 0.26 → 0.39, current liquidity 0.42 → 0.66, autonomy 0.49 → 0.50, financial leverage 1.05 → 1.02.</p></section>
 
-<section class="glass"><h2>Main findings</h2><ol class="find">
+<section class="glass" id="findings"><h2>Main findings</h2><ol class="find">
 <li>Four industry factors drive the results: regulated gas tariffs alongside market-priced refined products; a currency mismatch (mostly foreign-currency debt vs mainly som revenue, 93.1% domestic in 2024); high capital intensity; and 99.9% state ownership, which both supports and constrains the company.</li>
 <li>Revenue grew 20,716 → 28,321 bln UZS (+36.7%), led by refined oil &amp; gas products (share 46.4% → 53.5%); gas transportation collapsed 329 → 85 bln UZS.</li>
 <li>Non-current assets grew 101,125 → 125,860 bln UZS, mainly investments in joint ventures and associates (21,148 → 46,657), while cash fell 2,217 → 1,283 bln UZS.</li>
@@ -132,6 +172,14 @@ table tr[data-measure]{cursor:pointer;transition:background .25s}table tr[data-m
 <li>Altman Z was 0.85, 0.73, 0.60 and 0.73 — always in the crisis zone below 1.23, dragged down by negative net working capital (K₁) and weak asset profitability (K₂, K₃).</li>
 <li>Factoring, loan prolongation and recapitalisation improve liquidity (current ratio 0.42 → 0.66) and autonomy (0.488 → 0.503), but S(0;0;1) remains: the measures reduce tension rather than fully restore stability.</li>
 </ol></section>
+
+<section class="glass" id="methodology"><h2>Methodology</h2>
+<div class="tilegrid methodgrid">
+<article class="tile"><span class="num">A</span><h3>Absolute indicators</h3><p>Own working capital and long-/short-term funding sources compared with inventories.</p><div class="chips"><span>Stability type S</span><span class="bad">Uzbekneftegaz: mainly S(0;0;1)</span><span>Unstable</span></div></article>
+<article class="tile"><span class="num">R</span><h3>Relative indicators</h3><p>Ratios and balance-liquidity grouping against normative levels.</p><div class="chips"><span>Autonomy &gt; 0.50</span><span>Leverage &lt; 0.70</span><span>Manoeuvrability</span><span>Liquidity ratios</span><span>A1–A4 / P1–P4</span></div></article>
+<article class="tile"><span class="num">Z</span><h3>Integral assessment</h3><p>Altman’s five-factor model combines working capital, profitability, equity cover and asset turnover.</p><div class="chips"><span>K₁ net working capital / assets</span><span>K₂ net profit / assets</span><span>K₃ profit before tax / assets</span><span>K₄ equity / liabilities</span><span>K₅ revenue / assets</span><span class="bad">Z &lt; 1.23 crisis</span><span class="mid">1.23–2.90 grey</span><span class="good">Z ≥ 2.90 stable</span></div></article>
+<article class="tile full"><span class="tag">Data source</span><h3>Uzbekneftegaz consolidated financial statements</h3><p>All calculations use the company’s consolidated statements for the four-year analysis period.</p><div class="chips"><span>2021</span><span>2022</span><span>2023</span><span>2024</span></div></article>
+</div></section>
 
 </div><div id="tip"></div><div id="modalBack"><div id="modal" role="dialog" aria-modal="true"><button class="mclose" id="mClose" aria-label="Close">✕</button><div id="mBody"></div></div></div>
 <script>
@@ -246,11 +294,30 @@ function changeText(vals,i,d,suffix=''){if(i===0)return{change:0,text:'Base year
 function openKpi(def,i){setYear(i,false);const c=changeText(def.vals,i,def.d,def.suffix||'');
  openDetail({tag:'Key figure · '+years[i],title:def.label,value:fmt(def.vals[i],def.d)+(def.suffix||''),change:c.change,changeText:c.text,why:def.why[i],
  chips:[`2021: ${fmt(def.vals[0],def.d)}${def.suffix||''}`,`2024: ${fmt(def.vals[3],def.d)}${def.suffix||''}`],yearIdx:i,onYear:j=>openKpi(def,j)})}
-/* Year selector */
-const yb=document.getElementById('yearBar');
-years.forEach((y,i)=>{const b=document.createElement('button');b.textContent=y;b.onclick=()=>setYear(i);yb.appendChild(b)});
+/* Liquid-glass sliding pills (year + section nav) */
+function movePill(track,btn){if(!track||!btn)return;const pill=track.querySelector('.glasspill');if(!pill)return;
+ pill.style.width=btn.offsetWidth+'px';pill.style.transform=`translateX(${btn.offsetLeft}px)`}
+const yb=document.getElementById('yearBar'),yt=document.getElementById('yearTrack');
+years.forEach((y,i)=>{const b=document.createElement('button');b.textContent=y;b.onclick=()=>setYear(i);
+ b.addEventListener('mouseenter',()=>movePill(yt,b));yt.appendChild(b)});
+yt.addEventListener('mouseleave',()=>movePill(yt,yt.querySelectorAll('button')[selYear]));
+const navTrack=document.getElementById('navTrack'),navBtns=[...navTrack.querySelectorAll('button')];
+let activeNav=navBtns[0];
+function setNav(btn){activeNav=btn;navBtns.forEach(b=>b.classList.toggle('on',b===btn));movePill(navTrack,btn);
+ const nav=document.getElementById('topNav');if(nav.scrollWidth>nav.clientWidth)nav.scrollTo({left:btn.offsetLeft-24,behavior:'smooth'})}
+navBtns.forEach(btn=>{btn.addEventListener('mouseenter',()=>movePill(navTrack,btn));
+ btn.addEventListener('focus',()=>movePill(navTrack,btn));
+ btn.onclick=()=>{setNav(btn);document.getElementById(btn.dataset.target)?.scrollIntoView({behavior:'smooth'})}});
+navTrack.addEventListener('mouseleave',()=>movePill(navTrack,activeNav));
+const spy=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){
+ const btn=navBtns.find(b=>b.dataset.target===e.target.id);if(btn&&btn!==activeNav)setNav(btn)}})},
+ {rootMargin:'-28% 0px -58% 0px'});
+navBtns.forEach(b=>{const s=document.getElementById(b.dataset.target);if(s)spy.observe(s)});
+window.addEventListener('resize',()=>{movePill(yt,yt.querySelectorAll('button')[selYear]);movePill(navTrack,activeNav)});
+requestAnimationFrame(()=>{movePill(yt,yt.querySelectorAll('button')[selYear]);movePill(navTrack,activeNav)});
+setTimeout(()=>{movePill(yt,yt.querySelectorAll('button')[selYear]);movePill(navTrack,activeNav)},350);
 const hint=document.createElement('span');hint.className='hint';hint.textContent='Click any number or bar → why it happened';yb.appendChild(hint);
-function setYear(i,redraw=true){selYear=i;[...yb.querySelectorAll('button')].forEach((b,j)=>b.classList.toggle('on',j===i));renderKpis();
+function setYear(i,redraw=true){selYear=i;const bs=[...yt.querySelectorAll('button')];bs.forEach((b,j)=>b.classList.toggle('on',j===i));movePill(yt,bs[i]);renderKpis();
  if(redraw){drawRev();drawLiq();drawZ();drawBal()}}
 /* --- Upgraded charts with click-for-why, legend toggles, year highlight --- */
 drawRev=function(){const c=document.getElementById('revChart');c.innerHTML='';const s=svg(760,380),max=30000;

@@ -381,7 +381,7 @@ section#about{margin-bottom:30px}
 @media(prefers-reduced-motion:reduce){.nav-pill{transition:none}}
 </style></head><body>
 <header><span class="brand">Amir Anvarov<small>MSc Economics · University of Bonn</small></span><nav>
-<span class="nav-pill" aria-hidden="true"></span><a href="#research" data-spy="research">Research</a><a href="#experience" data-spy="experience">Experience</a><a href="#education" data-spy="education">Education</a><a href="#teaching-materials" data-spy="teaching-materials">Books</a><a href="#about" data-spy="about">About</a></nav><div class="scroll-progress" aria-hidden="true"></div></header>
+<span class="nav-pill" aria-hidden="true"></span><a href="#research" data-spy="research">Research</a><a href="thesis/financial-stability.html">Thesis</a><a href="#experience" data-spy="experience">Experience</a><a href="#education" data-spy="education">Education</a><a href="#teaching-materials" data-spy="teaching-materials">Books</a><a href="#about" data-spy="about">About</a></nav><div class="scroll-progress" aria-hidden="true"></div></header>
 <div class="wrap">
 <section id="home">
 <div class="hero"><div class="hero-text"><h1>Welcome!</h1><div class="intro">
@@ -423,10 +423,10 @@ section#about{margin-bottom:30px}
 </span><span class="chevron" aria-hidden="true"></span></button><div class="acc-body"><div class="acc-inner"><div class="pills"><a class="pill" href="papers/economic-security-uzbekistan.html">Read online</a></div>
 <p>Energy security is a key element of Uzbekistan’s national resilience and economic development. The paper assesses the resource, economic, technological and institutional dimensions of energy security, including dependence on natural gas and the transition to renewable generation.</p></div></div></div>
 
-<div class="paper accordion"><button class="acc-head" type="button" aria-expanded="false" aria-label="Toggle details"><span class="acc-head-text"><span class="paper-title"><a href="thesis/financial-stability.html"><em>Analysis and Assessment of the Financial Stability of an Oil and Gas Enterprise (Uzbekneftegaz JSC)</em></a></span>
-<span class="meta">Bachelor's thesis · Branch of the University of Oil and Gas (NRU) named after I.M. Gubkin in Tashkent, 2026</span>
+<div class="paper accordion"><button class="acc-head" type="button" aria-expanded="false" aria-label="Toggle details"><span class="acc-head-text"><span class="paper-title"><a href="thesis/financial-stability.html"><em>Bachelor's Thesis: Analysis and Assessment of the Financial Stability of an Oil and Gas Enterprise (Uzbekneftegaz JSC)</em></a></span>
+<span class="meta">Bachelor's Thesis 2026 · Branch of the University of Oil and Gas (NRU) named after I.M. Gubkin in Tashkent, 2026</span>
 <span class="meta">Interactive presentation: revenue and balance-sheet structure, liquidity ratios, Altman Z-score, proposed measures and modelled effect, 2021–2024</span>
-</span><span class="chevron" aria-hidden="true"></span></button><div class="acc-body"><div class="acc-inner"><div class="pills"><a class="pill" href="thesis/financial-stability.html">Open interactive thesis</a></div>
+</span><span class="chevron" aria-hidden="true"></span></button><div class="acc-body"><div class="acc-inner"><div class="pills"><a class="pill" href="thesis/financial-stability.html">Open Bachelor's Thesis</a></div>
 <p>Financial analysis of Uzbekneftegaz JSC for 2021–2024 with live charts: hover for exact values, switch indicators, and browse the original defence slides.</p></div></div></div>
 
 </section>
@@ -656,6 +656,10 @@ section#about{margin-bottom:30px}
     links[k].addEventListener('mouseenter',function(){movePill(links[k]);});
     links[k].addEventListener('focus',function(){movePill(links[k]);});
     links[k].addEventListener('click',function(){activate(k);});
+  });
+  document.querySelectorAll('header nav a:not([data-spy])').forEach(function(a){
+    a.addEventListener('mouseenter',function(){movePill(a);});
+    a.addEventListener('focus',function(){movePill(a);});
   });
   if(nav){
     nav.addEventListener('mouseleave',function(){

@@ -251,6 +251,46 @@ html:not(.js) .acc-head{cursor:default}
 @media(prefers-reduced-motion:reduce){
   .acc-body,.acc-inner,.chevron,.scroll-progress{transition:none}
 }
+
+/* compact hero + experience/education tiles */
+header{padding-top:11px;padding-bottom:11px}
+header .brand{font-size:19px}
+.wrap{padding-top:26px}
+section#home{padding:38px 46px 34px}
+.hero{grid-template-columns:1.35fr .65fr;gap:42px}
+.eyebrow{font-size:10.5px;padding:5px 14px;margin-bottom:14px}
+h1{font-size:clamp(32px,4.2vw,44px);margin-bottom:8px;font-weight:800}
+.hero-title{font-size:16.5px;margin-bottom:16px}
+.intro p{font-size:15.5px;line-height:1.65;margin-bottom:10px}
+.intro p:last-child{margin-bottom:0}
+.photo-ring{padding:6px;border-radius:23px}
+.hero-photo img{width:240px;aspect-ratio:1/1;object-fit:cover;object-position:38% 15%;border-radius:18px}
+.icons{gap:11px;margin-top:18px}
+.icons a{width:42px;height:42px}
+.icons svg{width:20px;height:20px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin-bottom:8px}
+.tile{border-radius:18px;overflow:hidden;
+  background:linear-gradient(160deg,rgba(255,255,255,.78),rgba(255,255,255,.5));
+  backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);
+  border:1px solid rgba(255,255,255,.85);
+  box-shadow:0 10px 26px rgba(16,36,62,.07), inset 0 1px 0 rgba(255,255,255,.95);
+  transition:transform .25s,box-shadow .25s,border-color .25s}
+.tile:hover{transform:translateY(-3px);border-color:rgba(91,127,166,.45);
+  box-shadow:0 18px 38px rgba(16,36,62,.12), inset 0 1px 0 rgba(255,255,255,.95)}
+.tile .acc-head{padding:20px 22px 18px;gap:14px}
+.tile .acc-inner{padding:0 22px}
+.tile.accordion.open .acc-inner,html:not(.js) .tile .acc-inner{padding-bottom:20px}
+.tile .acc-inner p{font-size:15px;line-height:1.65}
+.tile h3{display:block;font-size:17px;margin:0 0 3px}
+.tile .org{display:block;margin:0 0 10px;padding:0;font-size:14px}
+.tile .when{display:inline-block}
+.tile .chevron{width:32px;height:32px}
+@media(max-width:880px){
+  section#home{padding:30px 24px 28px}
+  .hero{gap:26px}
+  .hero-photo img{width:220px}
+  .tiles{grid-template-columns:1fr}
+}
 </style></head><body>
 <header><span class="brand">Amir Anvarov<small>MSc Economics · University of Bonn</small></span><nav>
 <a href="#research" data-spy="research">Research</a><a href="#experience" data-spy="experience">Experience</a><a href="#education" data-spy="education">Education</a><a href="#teaching-materials" data-spy="teaching-materials">Books</a><a href="#about" data-spy="about">About</a><a href="#contact" data-spy="contact">Contact</a></nav><div class="scroll-progress" aria-hidden="true"></div></header>
@@ -297,31 +337,19 @@ html:not(.js) .acc-head{cursor:default}
 </section>
 <section id="experience">
   <h2><span class="num">02</span>Experience</h2>
+  <div class="tiles">
 
-  <div class="role-head"><h3>ESL Teacher</h3><span class="when">2023 – 2026</span></div>
-  <div class="org">Hayat Land Academy Learning Centre, Chirchik, Uzbekistan</div>
-  <p>Taught 200+ students across 14+ groups and guided IELTS candidates to band scores of 6.5 and above. Developed IELTS Writing and Investment Banking textbooks adopted citywide by the Local Young Educators Network, founded AClassroom, an interactive learning platform, and founded and led the HLA Debate Club with 220+ participants.</p>
-
-  <div class="role-head"><h3>Procurement Intern</h3><span class="when">Jun 2025 – Jul 2025</span></div>
-  <div class="org">Shurtan Gas Chemical Complex LLC, Qarshi, Uzbekistan</div>
-  <p>Streamlined supplier assessments and processed 15+ contracts, coordinating with 5 engineering teams; assisted in evaluating supplier bids and ensuring compliance with corporate policies.</p>
-
-  <div class="role-head"><h3>Procurement Intern</h3><span class="when">Jun 2024 – Jul 2024</span></div>
-  <div class="org">Sanoat Energetika Guruhi (SANEG) JV LLC, Tashkent, Uzbekistan</div>
-  <p>Evaluated 19+ supplier bids and prepared 4 tenders for energy infrastructure projects; conducted market research and price analysis to optimise procurement decisions.</p>
-
-  <div class="role-head"><h3>Accounting Intern</h3><span class="when">Jun 2023 – Jul 2023</span></div>
-  <div class="org">Hududgaztaminot LLC, Tashkent, Uzbekistan</div>
-  <p>Contributed to financial reporting and expense reconciliation for large-scale, state-owned utility operations; supported monthly closings, updated ledgers, and verified account accuracy.</p>
-
+  <article class="tile accordion"><button class="acc-head" type="button" aria-expanded="false"><span class="acc-head-text"><h3>ESL Teacher</h3><span class="org">Hayat Land Academy Learning Centre, Chirchik, Uzbekistan</span><span class="when">2023 – 2026</span></span><span class="chevron" aria-hidden="true"></span></button><div class="acc-body"><div class="acc-inner"><p>Taught 200+ students across 14+ groups and guided IELTS candidates to band scores of 6.5 and above. Developed IELTS Writing and Investment Banking textbooks adopted citywide by the Local Young Educators Network, founded AClassroom, an interactive learning platform, and founded and led the HLA Debate Club with 220+ participants.</p></div></div></article>
+<article class="tile accordion"><button class="acc-head" type="button" aria-expanded="false"><span class="acc-head-text"><h3>Procurement Intern</h3><span class="org">Shurtan Gas Chemical Complex LLC, Qarshi, Uzbekistan</span><span class="when">Jun 2025 – Jul 2025</span></span><span class="chevron" aria-hidden="true"></span></button><div class="acc-body"><div class="acc-inner"><p>Streamlined supplier assessments and processed 15+ contracts, coordinating with 5 engineering teams; assisted in evaluating supplier bids and ensuring compliance with corporate policies.</p></div></div></article>
+<article class="tile accordion"><button class="acc-head" type="button" aria-expanded="false"><span class="acc-head-text"><h3>Procurement Intern</h3><span class="org">Sanoat Energetika Guruhi (SANEG) JV LLC, Tashkent, Uzbekistan</span><span class="when">Jun 2024 – Jul 2024</span></span><span class="chevron" aria-hidden="true"></span></button><div class="acc-body"><div class="acc-inner"><p>Evaluated 19+ supplier bids and prepared 4 tenders for energy infrastructure projects; conducted market research and price analysis to optimise procurement decisions.</p></div></div></article>
+<article class="tile accordion"><button class="acc-head" type="button" aria-expanded="false"><span class="acc-head-text"><h3>Accounting Intern</h3><span class="org">Hududgaztaminot LLC, Tashkent, Uzbekistan</span><span class="when">Jun 2023 – Jul 2023</span></span><span class="chevron" aria-hidden="true"></span></button><div class="acc-body"><div class="acc-inner"><p>Contributed to financial reporting and expense reconciliation for large-scale, state-owned utility operations; supported monthly closings, updated ledgers, and verified account accuracy.</p></div></div></article>
+</div>
   <h2 id="education"><span class="num">03</span>Education</h2>
+  <div class="tiles">
 
-  <div class="role-head"><h3>MSc in Economics</h3><span class="when">Oct 2026 – 2028 (expected)</span></div>
-  <div class="org">Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany</div>
-
-  <div class="role-head"><h3>BSc in Economics</h3><span class="when">2022 – 2026</span></div>
-  <div class="org">Branch of the University of Oil and Gas (NRU) named after I. M. Gubkin, Tashkent, Uzbekistan</div>
-  <p>Field of study: Economics and Sustainable Energy Development Projects.</p>
+  <article class="tile accordion"><button class="acc-head" type="button" aria-expanded="false"><span class="acc-head-text"><h3>MSc in Economics</h3><span class="org">Rheinische Friedrich-Wilhelms-Universität Bonn, Bonn, Germany</span><span class="when">Oct 2026 – 2028 (expected)</span></span><span class="chevron" aria-hidden="true"></span></button><div class="acc-body"><div class="acc-inner"><p></p></div></div></article>
+<article class="tile accordion"><button class="acc-head" type="button" aria-expanded="false"><span class="acc-head-text"><h3>BSc in Economics</h3><span class="org">Branch of the University of Oil and Gas (NRU) named after I. M. Gubkin, Tashkent, Uzbekistan</span><span class="when">2022 – 2026</span></span><span class="chevron" aria-hidden="true"></span></button><div class="acc-body"><div class="acc-inner"><p>Field of study: Economics and Sustainable Energy Development Projects.</p></div></div></article>
+</div>
 </section>
 <section id="teaching-materials">
   <h2><span class="num">04</span>Teaching Materials</h2>
